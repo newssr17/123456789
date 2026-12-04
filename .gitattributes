@@ -1,0 +1,14 @@
+# 统一换行，避免 Windows/Linux 来回提交时整文件 diff
+* text=auto eol=lf
+
+# 产物 JSON 是机器生成的，diff 没意义但归档有意义
+output/*.json      linguist-generated=true
+output/configs/*.json linguist-generated=true
+snapshots/*.json   linguist-generated=true
+
+# 明确写成二进制以外的东西，GitHub 上也当文本统计
+*.json text
+*.md   text
+*.py   text
+*.yml  text
+*.cmd  text eol=crlf

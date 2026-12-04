@@ -1,0 +1,28 @@
+# 依赖与临时目录
+.pylib/
+.tmp/
+
+# 上游 JSON 缓存：每次跑都会重新拉，不进仓库（避免每天几百 KB 的噪声提交）
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 打包产物
+dist/
+*.zip
+
+# 排查中间件
+reports/
+output/_*
