@@ -1,6 +1,15 @@
 {
   "sites": [
     {
+      "key": "fqzy_me",
+      "name": "番茄资源站",
+      "type": 1,
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "91md_me",
       "name": "麻豆资源站",
       "type": 1,

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T05:11:43Z",
+  "generated_at": "2026-12-04T05:05:51Z",
   "method": "v0_seed_only",
   "stats": {
-    "seeds": 338,
+    "seeds": 341,
     "ranked": 200,
     "skipped_offline": 0,
     "offline_mode": false
@@ -31,7 +31,7 @@
           "health": {
             "url": "https://lbapi9.com",
             "status_code": 200,
-            "response_time_ms": 380.94,
+            "response_time_ms": 858.98,
             "is_alive": true,
             "error": null
           },
@@ -65,7 +65,7 @@
           "health": {
             "url": "https://shayuapi.com",
             "status_code": 200,
-            "response_time_ms": 772.65,
+            "response_time_ms": 774.26,
             "is_alive": true,
             "error": null
           },
@@ -99,7 +99,7 @@
           "health": {
             "url": "https://slapibf.com",
             "status_code": 200,
-            "response_time_ms": 396.4,
+            "response_time_ms": 337.7,
             "is_alive": true,
             "error": null
           },
@@ -133,7 +133,7 @@
           "health": {
             "url": "http://fhapi9.com",
             "status_code": 200,
-            "response_time_ms": 522.76,
+            "response_time_ms": 576.58,
             "is_alive": true,
             "error": null
           },
@@ -167,7 +167,7 @@
           "health": {
             "url": "https://apilj.com",
             "status_code": 200,
-            "response_time_ms": 775.84,
+            "response_time_ms": 793.28,
             "is_alive": true,
             "error": null
           },
@@ -201,7 +201,7 @@
           "health": {
             "url": "https://xxavs.com",
             "status_code": 200,
-            "response_time_ms": 669.48,
+            "response_time_ms": 582.0,
             "is_alive": true,
             "error": null
           },
@@ -235,7 +235,7 @@
           "health": {
             "url": "https://aosikazy.com",
             "status_code": 200,
-            "response_time_ms": 748.41,
+            "response_time_ms": 739.28,
             "is_alive": true,
             "error": null
           },
@@ -269,7 +269,7 @@
           "health": {
             "url": "https://apiyutu.com",
             "status_code": 200,
-            "response_time_ms": 422.32,
+            "response_time_ms": 552.46,
             "is_alive": true,
             "error": null
           },
@@ -303,7 +303,7 @@
           "health": {
             "url": "https://apilsbzy1.com",
             "status_code": 200,
-            "response_time_ms": 422.51,
+            "response_time_ms": 585.04,
             "is_alive": true,
             "error": null
           },
@@ -323,7 +323,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 9999,
+        "speed_rank": 3,
         "zy_rating": 4.3,
         "zy_resource_count": 183497,
         "zy_today_updates": 20
@@ -337,7 +337,7 @@
           "health": {
             "url": "https://155api.com",
             "status_code": 200,
-            "response_time_ms": 357.7,
+            "response_time_ms": 87.94,
             "is_alive": true,
             "error": null
           },
@@ -371,7 +371,7 @@
           "health": {
             "url": "https://lovedan.net",
             "status_code": 200,
-            "response_time_ms": 1169.1,
+            "response_time_ms": 635.56,
             "is_alive": true,
             "error": null
           },
@@ -405,7 +405,7 @@
           "health": {
             "url": "https://naixxzy.com",
             "status_code": 200,
-            "response_time_ms": 428.71,
+            "response_time_ms": 835.27,
             "is_alive": true,
             "error": null
           },
@@ -439,7 +439,7 @@
           "health": {
             "url": "https://bfzyapi.com",
             "status_code": 200,
-            "response_time_ms": 741.7,
+            "response_time_ms": 742.88,
             "is_alive": true,
             "error": null
           },
@@ -473,7 +473,7 @@
           "health": {
             "url": "https://suonizy.net",
             "status_code": 200,
-            "response_time_ms": 564.11,
+            "response_time_ms": 531.14,
             "is_alive": true,
             "error": null
           },
@@ -507,7 +507,7 @@
           "health": {
             "url": "https://mtzy5.com",
             "status_code": 200,
-            "response_time_ms": 1490.69,
+            "response_time_ms": 3110.08,
             "is_alive": true,
             "error": null
           },
@@ -575,7 +575,7 @@
           "health": {
             "url": "https://thzy1.me",
             "status_code": 200,
-            "response_time_ms": 1143.29,
+            "response_time_ms": 1118.09,
             "is_alive": true,
             "error": null
           },
@@ -609,7 +609,7 @@
           "health": {
             "url": "https://jkunzyapi.com",
             "status_code": 200,
-            "response_time_ms": 435.18,
+            "response_time_ms": 403.06,
             "is_alive": true,
             "error": null
           },
@@ -643,7 +643,7 @@
           "health": {
             "url": "https://apidanaizi.com",
             "status_code": 200,
-            "response_time_ms": 190.9,
+            "response_time_ms": 188.42,
             "is_alive": true,
             "error": null
           },
@@ -711,7 +711,7 @@
           "health": {
             "url": "http://zuidazy.me",
             "status_code": 200,
-            "response_time_ms": 538.58,
+            "response_time_ms": 682.24,
             "is_alive": true,
             "error": null
           },
@@ -745,7 +745,7 @@
           "health": {
             "url": "https://api.niuniuzy.me",
             "status_code": 200,
-            "response_time_ms": 379.78,
+            "response_time_ms": 401.25,
             "is_alive": true,
             "error": null
           },
@@ -765,7 +765,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 10,
+        "speed_rank": 18,
         "zy_rating": 4.4,
         "zy_resource_count": 120171,
         "zy_today_updates": 5
@@ -779,7 +779,7 @@
           "health": {
             "url": "https://cj.yayazy.net",
             "status_code": 200,
-            "response_time_ms": 174.26,
+            "response_time_ms": 265.7,
             "is_alive": true,
             "error": null
           },
@@ -813,7 +813,7 @@
           "health": {
             "url": "https://api.wujinapi.me",
             "status_code": 403,
-            "response_time_ms": 120.27,
+            "response_time_ms": 125.77,
             "is_alive": true,
             "error": "HTTP 403 (在线但受限)"
           },
@@ -833,7 +833,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 3,
+        "speed_rank": 2,
         "zy_rating": 4.4,
         "zy_resource_count": 110878,
         "zy_today_updates": 17
@@ -847,7 +847,7 @@
           "health": {
             "url": "https://jyzyapi.com",
             "status_code": 403,
-            "response_time_ms": 91.37,
+            "response_time_ms": 82.64,
             "is_alive": true,
             "error": "HTTP 403 (在线但受限)"
           },
@@ -867,7 +867,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 17,
+        "speed_rank": 19,
         "zy_rating": 4.3,
         "zy_resource_count": 110878,
         "zy_today_updates": 17
@@ -881,7 +881,7 @@
           "health": {
             "url": "https://api.guangsuapi.com",
             "status_code": 200,
-            "response_time_ms": 242.93,
+            "response_time_ms": 276.74,
             "is_alive": true,
             "error": null
           },
@@ -915,7 +915,7 @@
           "health": {
             "url": "https://subocj.com",
             "status_code": 403,
-            "response_time_ms": 100.18,
+            "response_time_ms": 90.82,
             "is_alive": true,
             "error": "HTTP 403 (在线但受限)"
           },
@@ -949,7 +949,7 @@
           "health": {
             "url": "https://fqzy.me",
             "status_code": 200,
-            "response_time_ms": 1121.17,
+            "response_time_ms": 1087.77,
             "is_alive": true,
             "error": null
           },
@@ -969,7 +969,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 16,
+        "speed_rank": 15,
         "zy_rating": 4.5,
         "zy_resource_count": 110302,
         "zy_today_updates": 17
@@ -983,7 +983,7 @@
           "health": {
             "url": "http://hongniuzy2.com",
             "status_code": 200,
-            "response_time_ms": 234.06,
+            "response_time_ms": 188.6,
             "is_alive": true,
             "error": null
           },
@@ -1017,7 +1017,7 @@
           "health": {
             "url": "https://haohuazy.com",
             "status_code": 200,
-            "response_time_ms": 567.27,
+            "response_time_ms": 592.43,
             "is_alive": true,
             "error": null
           },
@@ -1037,7 +1037,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 18,
+        "speed_rank": 20,
         "zy_rating": 4.4,
         "zy_resource_count": 109818,
         "zy_today_updates": 17
@@ -1051,7 +1051,7 @@
           "health": {
             "url": "https://huyazy.net",
             "status_code": 200,
-            "response_time_ms": 269.12,
+            "response_time_ms": 328.12,
             "is_alive": true,
             "error": null
           },
@@ -1085,7 +1085,7 @@
           "health": {
             "url": "https://json.xingba222.com",
             "status_code": 200,
-            "response_time_ms": 346.25,
+            "response_time_ms": 641.34,
             "is_alive": true,
             "error": null
           },
@@ -1119,7 +1119,7 @@
           "health": {
             "url": "https://jszyapi.com",
             "status_code": 403,
-            "response_time_ms": 89.73,
+            "response_time_ms": 67.48,
             "is_alive": true,
             "error": "HTTP 403 (在线但受限)"
           },
@@ -1139,7 +1139,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 20,
+        "speed_rank": 9999,
         "zy_rating": 4.4,
         "zy_resource_count": 102002,
         "zy_today_updates": 20
@@ -1153,7 +1153,7 @@
           "health": {
             "url": "https://m3u8.apiyhzy.com",
             "status_code": 500,
-            "response_time_ms": 336.31,
+            "response_time_ms": 513.02,
             "is_alive": true,
             "error": "在线（ziyuanzu 确认，本地检测: 500）"
           },
@@ -1187,7 +1187,7 @@
           "health": {
             "url": "https://heiliaozyapi.com",
             "status_code": 500,
-            "response_time_ms": 639.61,
+            "response_time_ms": 633.28,
             "is_alive": true,
             "error": "在线（ziyuanzu 确认，本地检测: 500）"
           },
@@ -1207,7 +1207,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 2,
+        "speed_rank": 6,
         "zy_rating": 4.4,
         "zy_resource_count": 98019,
         "zy_today_updates": 20
@@ -1221,7 +1221,7 @@
           "health": {
             "url": "https://p2100.net",
             "status_code": 403,
-            "response_time_ms": 91.3,
+            "response_time_ms": 134.27,
             "is_alive": true,
             "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
           },
@@ -1255,7 +1255,7 @@
           "health": {
             "url": "https://ffzy5.tv",
             "status_code": 200,
-            "response_time_ms": 781.66,
+            "response_time_ms": 766.71,
             "is_alive": true,
             "error": null
           },
@@ -1289,7 +1289,7 @@
           "health": {
             "url": "https://www.mdzyapi.com",
             "status_code": 200,
-            "response_time_ms": 397.77,
+            "response_time_ms": 441.05,
             "is_alive": true,
             "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
           },
@@ -1309,7 +1309,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 15,
+        "speed_rank": 17,
         "zy_rating": 4.1,
         "zy_resource_count": 80640,
         "zy_today_updates": 20
@@ -1323,7 +1323,7 @@
           "health": {
             "url": "https://api.xiaojizy.live",
             "status_code": 200,
-            "response_time_ms": 196.25,
+            "response_time_ms": 215.27,
             "is_alive": true,
             "error": null
           },
@@ -1357,7 +1357,7 @@
           "health": {
             "url": "https://tyyszyapi.com",
             "status_code": 200,
-            "response_time_ms": 472.1,
+            "response_time_ms": 636.87,
             "is_alive": true,
             "error": null
           },
@@ -1391,7 +1391,7 @@
           "health": {
             "url": "https://360zy.com",
             "status_code": 200,
-            "response_time_ms": 931.85,
+            "response_time_ms": 1644.0,
             "is_alive": true,
             "error": null
           },
@@ -1425,7 +1425,7 @@
           "health": {
             "url": "https://ikunzyapi.com",
             "status_code": 200,
-            "response_time_ms": 517.74,
+            "response_time_ms": 484.92,
             "is_alive": true,
             "error": null
           },
@@ -1459,7 +1459,7 @@
           "health": {
             "url": "https://iqiyizyapi.com",
             "status_code": 200,
-            "response_time_ms": 2083.21,
+            "response_time_ms": 1907.92,
             "is_alive": true,
             "error": null
           },
@@ -1493,7 +1493,7 @@
           "health": {
             "url": "https://hsckzy888.com",
             "status_code": 200,
-            "response_time_ms": 187.74,
+            "response_time_ms": 184.92,
             "is_alive": true,
             "error": null
           },
@@ -1527,7 +1527,7 @@
           "health": {
             "url": "https://jipinvip1.com",
             "status_code": 200,
-            "response_time_ms": 490.85,
+            "response_time_ms": 414.35,
             "is_alive": true,
             "error": null
           },
@@ -1547,7 +1547,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 8,
+        "speed_rank": 10,
         "zy_rating": 4,
         "zy_resource_count": 54823,
         "zy_today_updates": 20
@@ -1561,7 +1561,7 @@
           "health": {
             "url": "https://api.douapi.cc",
             "status_code": 403,
-            "response_time_ms": 164.03,
+            "response_time_ms": 171.48,
             "is_alive": true,
             "error": "HTTP 403 (在线但受限)"
           },
@@ -1595,7 +1595,7 @@
           "health": {
             "url": "https://www.jingpinx.com",
             "status_code": 200,
-            "response_time_ms": 1054.51,
+            "response_time_ms": 1059.96,
             "is_alive": true,
             "error": null
           },
@@ -1615,7 +1615,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 19,
+        "speed_rank": 9999,
         "zy_rating": 4.2,
         "zy_resource_count": 50000,
         "zy_today_updates": 0
@@ -1629,7 +1629,7 @@
           "health": {
             "url": "https://caiji.semaozy.net",
             "status_code": 200,
-            "response_time_ms": 326.37,
+            "response_time_ms": 335.85,
             "is_alive": true,
             "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
           },
@@ -1663,7 +1663,7 @@
           "health": {
             "url": "https://dadiapi.com",
             "status_code": 200,
-            "response_time_ms": 833.43,
+            "response_time_ms": 788.5,
             "is_alive": true,
             "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
           },
@@ -1697,7 +1697,7 @@
           "health": {
             "url": "https://api.apibdzy.com",
             "status_code": 200,
-            "response_time_ms": 443.07,
+            "response_time_ms": 429.18,
             "is_alive": true,
             "error": null
           },
@@ -1717,7 +1717,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 9999,
+        "speed_rank": 16,
         "zy_rating": 4,
         "zy_resource_count": 44118,
         "zy_today_updates": 20
@@ -1731,7 +1731,7 @@
           "health": {
             "url": "https://api.ddapi.cc",
             "status_code": 403,
-            "response_time_ms": 527.17,
+            "response_time_ms": 194.29,
             "is_alive": true,
             "error": "HTTP 403 (在线但受限)"
           },
@@ -1765,7 +1765,7 @@
           "health": {
             "url": "https://91md.me",
             "status_code": 200,
-            "response_time_ms": 346.37,
+            "response_time_ms": 450.47,
             "is_alive": true,
             "error": null
           },
@@ -1799,7 +1799,7 @@
           "health": {
             "url": "https://api.maoyanapi.top",
             "status_code": 200,
-            "response_time_ms": 685.45,
+            "response_time_ms": 636.77,
             "is_alive": true,
             "error": null
           },
@@ -1819,7 +1819,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 6,
+        "speed_rank": 7,
         "zy_rating": 4,
         "zy_resource_count": 24752,
         "zy_today_updates": 12
@@ -1833,7 +1833,7 @@
           "health": {
             "url": "https://www.msnii.com",
             "status_code": 200,
-            "response_time_ms": 155.96,
+            "response_time_ms": 152.87,
             "is_alive": true,
             "error": null
           },
@@ -1853,7 +1853,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 7,
+        "speed_rank": 9,
         "zy_rating": 4,
         "zy_resource_count": 23787,
         "zy_today_updates": 12
@@ -1867,7 +1867,7 @@
           "health": {
             "url": "https://www.gdlsp.com",
             "status_code": 200,
-            "response_time_ms": 162.6,
+            "response_time_ms": 164.91,
             "is_alive": true,
             "error": null
           },
@@ -1901,7 +1901,7 @@
           "health": {
             "url": "https://www.pgxdy.com",
             "status_code": 200,
-            "response_time_ms": 437.34,
+            "response_time_ms": 423.19,
             "is_alive": true,
             "error": null
           },
@@ -1921,7 +1921,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 9,
+        "speed_rank": 12,
         "zy_rating": 4,
         "zy_resource_count": 23465,
         "zy_today_updates": 12
@@ -1935,7 +1935,7 @@
           "health": {
             "url": "https://www.xrbsp.com",
             "status_code": 200,
-            "response_time_ms": 171.39,
+            "response_time_ms": 183.15,
             "is_alive": true,
             "error": null
           },
@@ -1955,7 +1955,7 @@
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 12,
+        "speed_rank": 8,
         "zy_rating": 4,
         "zy_resource_count": 23459,
         "zy_today_updates": 12
@@ -1969,7 +1969,7 @@
           "health": {
             "url": "https://www.kxgav.com",
             "status_code": 200,
-            "response_time_ms": 180.75,
+            "response_time_ms": 163.61,
             "is_alive": true,
             "error": null
           },
@@ -2003,7 +2003,7 @@
           "health": {
             "url": "https://api.vnzyz.com",
             "status_code": 200,
-            "response_time_ms": 177.06,
+            "response_time_ms": 175.77,
             "is_alive": true,
             "error": null
           },
@@ -2105,7 +2105,7 @@
           "health": {
             "url": "https://bhziyuan.com",
             "status_code": 200,
-            "response_time_ms": 638.06,
+            "response_time_ms": 638.2,
             "is_alive": true,
             "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
           },
@@ -4997,7 +4997,7 @@
     },
     {
       "domain": "csp_newdoubanguard",
-      "name": "🐮【更新日期:20261127】🐮",
+      "name": "🐮【更新日期:20261203-1】🐮",
       "url": "https://csp_newdoubanguard/",
       "api_guess": "https://csp_newdoubanguard/api.php/provide/vod/",
       "api_from_source": false,
@@ -5437,6 +5437,27 @@
       "rank": 162
     },
     {
+      "domain": "csp_wexaiguluguard",
+      "name": "💥咕噜┃秒播💥",
+      "url": "https://csp_wexaiguluguard/",
+      "api_guess": "https://csp_wexaiguluguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 163
+    },
+    {
       "domain": "csp_wexaidubokuguard",
       "name": "💥独播┃秒播💥",
       "url": "https://csp_wexaidubokuguard/",
@@ -5455,7 +5476,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 163
+      "rank": 164
     },
     {
       "domain": "csp_wexaiyueyueguard",
@@ -5476,7 +5497,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 164
+      "rank": 165
     },
     {
       "domain": "csp_wexaiwencaiguard",
@@ -5497,7 +5518,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 165
+      "rank": 166
     },
     {
       "domain": "csp_wexfengye4kguard",
@@ -5518,7 +5539,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 166
+      "rank": 167
     },
     {
       "domain": "csp_wexaijianpianguard",
@@ -5539,7 +5560,49 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 167
+      "rank": 168
+    },
+    {
+      "domain": "csp_wexaipingguoguard",
+      "name": "💥苹果┃秒播💥",
+      "url": "https://csp_wexaipingguoguard/",
+      "api_guess": "https://csp_wexaipingguoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 169
+    },
+    {
+      "domain": "csp_wexaijuzhiguard",
+      "name": "💥橘汁┃秒播💥",
+      "url": "https://csp_wexaijuzhiguard/",
+      "api_guess": "https://csp_wexaijuzhiguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 170
     },
     {
       "domain": "csp_wexaijuxiafanguard",
@@ -5560,7 +5623,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 168
+      "rank": 171
     },
     {
       "domain": "csp_wexappv7guard",
@@ -5581,7 +5644,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 169
+      "rank": 172
     },
     {
       "domain": "csp_wexaiyiysguard",
@@ -5602,7 +5665,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 170
+      "rank": 173
     },
     {
       "domain": "csp_wexaireboguard",
@@ -5623,7 +5686,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 171
+      "rank": 174
     },
     {
       "domain": "csp_wexaiboboguard",
@@ -5644,7 +5707,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 172
+      "rank": 175
     },
     {
       "domain": "csp_wexaiikanbotguard",
@@ -5665,7 +5728,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 173
+      "rank": 176
     },
     {
       "domain": "csp_liveaihuyaguard",
@@ -5686,7 +5749,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 174
+      "rank": 177
     },
     {
       "domain": "csp_liveaidouyuguard",
@@ -5707,7 +5770,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 175
+      "rank": 178
     },
     {
       "domain": "csp_liveaibiliguard",
@@ -5728,7 +5791,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 176
+      "rank": 179
     },
     {
       "domain": "csp_manjuaihongguoguard",
@@ -5749,7 +5812,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 177
+      "rank": 180
     },
     {
       "domain": "csp_manjuaihuolongguard",
@@ -5770,7 +5833,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 178
+      "rank": 181
     },
     {
       "domain": "csp_manjuaiqimaoguard",
@@ -5791,7 +5854,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 179
+      "rank": 182
     },
     {
       "domain": "csp_manjuaixifanguard",
@@ -5812,7 +5875,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 180
+      "rank": 183
     },
     {
       "domain": "csp_manjuaihemaguard",
@@ -5833,7 +5896,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 181
+      "rank": 184
     },
     {
       "domain": "csp_duanjuaihaokanguard",
@@ -5854,7 +5917,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 182
+      "rank": 185
     },
     {
       "domain": "csp_duanjuaiqimiaoguard",
@@ -5875,7 +5938,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 183
+      "rank": 186
     },
     {
       "domain": "csp_duanjuaixingyaguard",
@@ -5896,7 +5959,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 184
+      "rank": 187
     },
     {
       "domain": "csp_duanjuaiweiguanguard",
@@ -5917,7 +5980,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 185
+      "rank": 188
     },
     {
       "domain": "csp_animeaigongheguoguard",
@@ -5938,7 +6001,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 186
+      "rank": 189
     },
     {
       "domain": "csp_animexifanguard",
@@ -5959,7 +6022,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 187
+      "rank": 190
     },
     {
       "domain": "csp_animeciyuanchengguard",
@@ -5980,7 +6043,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 188
+      "rank": 191
     },
     {
       "domain": "csp_animeaimoduguard",
@@ -6001,7 +6064,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 189
+      "rank": 192
     },
     {
       "domain": "csp_bookhongguoguard",
@@ -6022,7 +6085,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 190
+      "rank": 193
     },
     {
       "domain": "csp_bookhemaguard",
@@ -6043,7 +6106,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 191
+      "rank": 194
     },
     {
       "domain": "csp_bookaiyuetingguard",
@@ -6064,7 +6127,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 192
+      "rank": 195
     },
     {
       "domain": "csp_bookai23tingshuguard",
@@ -6085,7 +6148,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 193
+      "rank": 196
     },
     {
       "domain": "csp_childrenaibaobaoguard",
@@ -6106,7 +6169,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 194
+      "rank": 197
     },
     {
       "domain": "csp_childrenaibeiwaguard",
@@ -6127,7 +6190,7 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 195
+      "rank": 198
     },
     {
       "domain": "csp_childrenaitutuguard",
@@ -6148,76 +6211,13 @@
       ],
       "source_meta": {},
       "last_checked": null,
-      "rank": 196
+      "rank": 199
     },
     {
       "domain": "csp_musicaitangdouguard",
       "name": "💃跳舞┃教学💃",
       "url": "https://csp_musicaitangdouguard/",
       "api_guess": "https://csp_musicaitangdouguard/api.php/provide/vod/",
-      "api_from_source": false,
-      "v0_scores": {
-        "reachable": 0.5,
-        "awesome_rating": 0.0,
-        "speed_rank": 9999,
-        "zy_rating": 0,
-        "zy_resource_count": 0,
-        "zy_today_updates": 0
-      },
-      "tags": [
-        "tvbox:王二小"
-      ],
-      "source_meta": {},
-      "last_checked": null,
-      "rank": 197
-    },
-    {
-      "domain": "csp_musicailiyuanguard",
-      "name": "🎎戏曲┃秒播🎎",
-      "url": "https://csp_musicailiyuanguard/",
-      "api_guess": "https://csp_musicailiyuanguard/api.php/provide/vod/",
-      "api_from_source": false,
-      "v0_scores": {
-        "reachable": 0.5,
-        "awesome_rating": 0.0,
-        "speed_rank": 9999,
-        "zy_rating": 0,
-        "zy_resource_count": 0,
-        "zy_today_updates": 0
-      },
-      "tags": [
-        "tvbox:王二小"
-      ],
-      "source_meta": {},
-      "last_checked": null,
-      "rank": 198
-    },
-    {
-      "domain": "csp_musicaiqingtingguard",
-      "name": "🎼蜻蜓┃电台🎼",
-      "url": "https://csp_musicaiqingtingguard/",
-      "api_guess": "https://csp_musicaiqingtingguard/api.php/provide/vod/",
-      "api_from_source": false,
-      "v0_scores": {
-        "reachable": 0.5,
-        "awesome_rating": 0.0,
-        "speed_rank": 9999,
-        "zy_rating": 0,
-        "zy_resource_count": 0,
-        "zy_today_updates": 0
-      },
-      "tags": [
-        "tvbox:王二小"
-      ],
-      "source_meta": {},
-      "last_checked": null,
-      "rank": 199
-    },
-    {
-      "domain": "csp_musicaiiktvguard",
-      "name": "🎼KTV┃音乐🎼",
-      "url": "https://csp_musicaiiktvguard/",
-      "api_guess": "https://csp_musicaiiktvguard/api.php/provide/vod/",
       "api_from_source": false,
       "v0_scores": {
         "reachable": 0.5,
