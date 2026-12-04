@@ -1,0 +1,36 @@
+{
+  "urls": [],
+  "repos": [
+    {
+      "file": "configs/repo-01.json",
+      "name": "影视源 #1-9",
+      "sites": 9
+    },
+    {
+      "file": "configs/repo-02.json",
+      "name": "影视源 #10-18",
+      "sites": 9
+    },
+    {
+      "file": "configs/repo-03.json",
+      "name": "影视源 #19-27",
+      "sites": 9
+    },
+    {
+      "file": "configs/repo-04.json",
+      "name": "影视源 #28-35",
+      "sites": 8
+    },
+    {
+      "file": "configs/repo-05.json",
+      "name": "影视源 #36-43",
+      "sites": 8
+    },
+    {
+      "file": "configs/repo-06.json",
+      "name": "影视源 #44-51",
+      "sites": 8
+    }
+  ],
+  "_note": "urls 为空：多仓订阅里的 url 必须指向**配置文件**地址，本机没有发布地址，所以只生成了 output/configs/*.json。要用多仓，请带 --base-url 指向这些文件的公网地址（例如 GitHub raw），或直接使用 单仓聚合.json。"
+}

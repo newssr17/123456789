@@ -1,0 +1,6238 @@
+{
+  "generated_at": "2026-12-02T05:11:43Z",
+  "method": "v0_seed_only",
+  "stats": {
+    "seeds": 338,
+    "ranked": 200,
+    "skipped_offline": 0,
+    "offline_mode": false
+  },
+  "items": [
+    {
+      "domain": "lbapi9.com",
+      "name": "乐播资源站",
+      "url": "https://lbapi9.com",
+      "api_guess": "https://lbapi9.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 326862,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://lbapi9.com",
+            "status_code": 200,
+            "response_time_ms": 380.94,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/leboziyuanzhan",
+          "description": "乐播资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 1
+    },
+    {
+      "domain": "shayuapi.com",
+      "name": "鲨鱼资源站",
+      "url": "https://shayuapi.com",
+      "api_guess": "https://shayuapi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 278130,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://shayuapi.com",
+            "status_code": 200,
+            "response_time_ms": 772.65,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/shayuziyuanzhan",
+          "description": "鲨鱼资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 2
+    },
+    {
+      "domain": "slapibf.com",
+      "name": "森林资源站",
+      "url": "https://slapibf.com",
+      "api_guess": "https://slapibf.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 251456,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://slapibf.com",
+            "status_code": 200,
+            "response_time_ms": 396.4,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/senlinziyuanzhan",
+          "description": "森林资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 3
+    },
+    {
+      "domain": "fhapi9.com",
+      "name": "番号资源站",
+      "url": "http://fhapi9.com",
+      "api_guess": "http://fhapi9.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.1,
+        "zy_resource_count": 228651,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "http://fhapi9.com",
+            "status_code": 200,
+            "response_time_ms": 522.76,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/fanhaoziyuanzhan",
+          "description": "番号资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 4
+    },
+    {
+      "domain": "apilj.com",
+      "name": "辣椒资源站",
+      "url": "https://apilj.com",
+      "api_guess": "https://apilj.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.5,
+        "zy_resource_count": 223171,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://apilj.com",
+            "status_code": 200,
+            "response_time_ms": 775.84,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/lajiaoziyuanzhan",
+          "description": "辣椒资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 5
+    },
+    {
+      "domain": "xxavs.com",
+      "name": "湿乐园资源站",
+      "url": "https://xxavs.com",
+      "api_guess": "https://xxavs.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.1,
+        "zy_resource_count": 220238,
+        "zy_today_updates": 2
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://xxavs.com",
+            "status_code": 200,
+            "response_time_ms": 669.48,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/shileyuanziyuanzhan",
+          "description": "湿乐园采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 6
+    },
+    {
+      "domain": "aosikazy.com",
+      "name": "奥斯卡资源站",
+      "url": "https://aosikazy.com",
+      "api_guess": "https://aosikazy.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 212318,
+        "zy_today_updates": 50
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://aosikazy.com",
+            "status_code": 200,
+            "response_time_ms": 748.41,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/aosikaziyuanzhan",
+          "description": "奥斯卡资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 7
+    },
+    {
+      "domain": "apiyutu.com",
+      "name": "玉兔资源站",
+      "url": "https://apiyutu.com",
+      "api_guess": "https://apiyutu.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 209913,
+        "zy_today_updates": 10
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://apiyutu.com",
+            "status_code": 200,
+            "response_time_ms": 422.32,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/yutuziyuanzhan",
+          "description": "玉兔资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 8
+    },
+    {
+      "domain": "apilsbzy1.com",
+      "name": "老色X资源站",
+      "url": "https://apilsbzy1.com",
+      "api_guess": "https://apilsbzy1.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 209913,
+        "zy_today_updates": 10
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://apilsbzy1.com",
+            "status_code": 200,
+            "response_time_ms": 422.51,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/laosexziyuanzhan",
+          "description": "老色X资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 9
+    },
+    {
+      "domain": "155api.com",
+      "name": "155资源站",
+      "url": "https://155api.com",
+      "api_guess": "https://155api.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 183497,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://155api.com",
+            "status_code": 200,
+            "response_time_ms": 357.7,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/155ziyuanzhan",
+          "description": "155资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 10
+    },
+    {
+      "domain": "lovedan.net",
+      "name": "艾旦资源站",
+      "url": "https://lovedan.net",
+      "api_guess": "https://lovedan.net/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 178304,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://lovedan.net",
+            "status_code": 200,
+            "response_time_ms": 1169.1,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/aidanziyuanzhan",
+          "description": "艾旦影视资源采集站，资源丰富"
+        }
+      },
+      "last_checked": null,
+      "rank": 11
+    },
+    {
+      "domain": "naixxzy.com",
+      "name": "奶香香资源站",
+      "url": "https://naixxzy.com",
+      "api_guess": "https://naixxzy.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.5,
+        "zy_resource_count": 175434,
+        "zy_today_updates": 50
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://naixxzy.com",
+            "status_code": 200,
+            "response_time_ms": 428.71,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/naixiangxiangziyuanzhan",
+          "description": "奶香香资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 12
+    },
+    {
+      "domain": "bfzyapi.com",
+      "name": "暴风资源站",
+      "url": "https://bfzyapi.com",
+      "api_guess": "https://bfzyapi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.6,
+        "zy_resource_count": 155982,
+        "zy_today_updates": 4
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://bfzyapi.com",
+            "status_code": 200,
+            "response_time_ms": 741.7,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/baofengziyuanzhan",
+          "description": "暴风资源采集站，秒播体验无水印"
+        }
+      },
+      "last_checked": null,
+      "rank": 13
+    },
+    {
+      "domain": "suonizy.net",
+      "name": "索尼采集站",
+      "url": "https://suonizy.net",
+      "api_guess": "https://suonizy.net/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 142917,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://suonizy.net",
+            "status_code": 200,
+            "response_time_ms": 564.11,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/suonicaijizhan",
+          "description": "索尼采集站，资源丰富稳定"
+        }
+      },
+      "last_checked": null,
+      "rank": 14
+    },
+    {
+      "domain": "mtzy5.com",
+      "name": "茅台资源站",
+      "url": "https://mtzy5.com",
+      "api_guess": "https://mtzy5.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 141529,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://mtzy5.com",
+            "status_code": 200,
+            "response_time_ms": 1490.69,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/maotaiziyuanzhan",
+          "description": "茅台资源采集站，稳定更新"
+        }
+      },
+      "last_checked": null,
+      "rank": 15
+    },
+    {
+      "domain": "dbzy.tv",
+      "name": "豆瓣资源站",
+      "url": "https://dbzy.tv",
+      "api_guess": "https://dbzy.tv/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 139955,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://dbzy.tv",
+            "status_code": null,
+            "response_time_ms": null,
+            "is_alive": true,
+            "error": "在线（ziyuanzu 确认，本地检测: Connection Error）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/doubanziyuanzhan",
+          "description": "豆瓣资源采集站，稳定更新"
+        }
+      },
+      "last_checked": null,
+      "rank": 16
+    },
+    {
+      "domain": "thzy1.me",
+      "name": "桃花资源站",
+      "url": "https://thzy1.me",
+      "api_guess": "https://thzy1.me/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 138381,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://thzy1.me",
+            "status_code": 200,
+            "response_time_ms": 1143.29,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/taohuaziyuanzhan",
+          "description": "桃花资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 17
+    },
+    {
+      "domain": "jkunzyapi.com",
+      "name": "JKUN资源站",
+      "url": "https://jkunzyapi.com",
+      "api_guess": "https://jkunzyapi.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 129699,
+        "zy_today_updates": 50
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://jkunzyapi.com",
+            "status_code": 200,
+            "response_time_ms": 435.18,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/jkunziyuanzhan",
+          "description": "JKUN资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 18
+    },
+    {
+      "domain": "apidanaizi.com",
+      "name": "大X子资源站",
+      "url": "https://apidanaizi.com",
+      "api_guess": "https://apidanaizi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 14,
+        "zy_rating": 4.4,
+        "zy_resource_count": 127826,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://apidanaizi.com",
+            "status_code": 200,
+            "response_time_ms": 190.9,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/daxziziyuanzhan",
+          "description": "大X子资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 19
+    },
+    {
+      "domain": "api.souavzyw.net",
+      "name": "搜av资源站",
+      "url": "https://api.souavzyw.net",
+      "api_guess": "https://api.souavzyw.net/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4,
+        "zy_resource_count": 125142,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.souavzyw.net",
+            "status_code": null,
+            "response_time_ms": null,
+            "is_alive": true,
+            "error": "在线（ziyuanzu 确认，本地检测: Connection Error）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/souavziyuanzhan",
+          "description": "搜av资源采集站"
+        }
+      },
+      "last_checked": null,
+      "rank": 20
+    },
+    {
+      "domain": "zuidazy.me",
+      "name": "最大资源站",
+      "url": "http://zuidazy.me",
+      "api_guess": "http://zuidazy.me/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.5,
+        "zy_resource_count": 122136,
+        "zy_today_updates": 5
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "http://zuidazy.me",
+            "status_code": 200,
+            "response_time_ms": 538.58,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/zuidaziyuanzhan",
+          "description": "最大资源采集站，资源量最大"
+        }
+      },
+      "last_checked": null,
+      "rank": 21
+    },
+    {
+      "domain": "api.niuniuzy.me",
+      "name": "牛牛资源",
+      "url": "https://api.niuniuzy.me",
+      "api_guess": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.5,
+        "zy_resource_count": 122131,
+        "zy_today_updates": 5
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.niuniuzy.me",
+            "status_code": 200,
+            "response_time_ms": 379.78,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/niuniuziyuan",
+          "description": "牛牛资源采集站，稳定高速"
+        }
+      },
+      "last_checked": null,
+      "rank": 22
+    },
+    {
+      "domain": "cj.yayazy.net",
+      "name": "鸭鸭资源站",
+      "url": "https://cj.yayazy.net",
+      "api_guess": "https://cj.yayazy.net/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 10,
+        "zy_rating": 4.4,
+        "zy_resource_count": 120171,
+        "zy_today_updates": 5
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://cj.yayazy.net",
+            "status_code": 200,
+            "response_time_ms": 174.26,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/yayaziyuanzhan",
+          "description": "丫丫资源采集站，资源丰富稳定"
+        }
+      },
+      "last_checked": null,
+      "rank": 23
+    },
+    {
+      "domain": "api.wujinapi.me",
+      "name": "无尽资源站",
+      "url": "https://api.wujinapi.me",
+      "api_guess": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 5,
+        "zy_rating": 4.5,
+        "zy_resource_count": 118487,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.wujinapi.me",
+            "status_code": 403,
+            "response_time_ms": 120.27,
+            "is_alive": true,
+            "error": "HTTP 403 (在线但受限)"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/wujinziyuanzhan",
+          "description": "无尽资源采集站，资源丰富稳定"
+        }
+      },
+      "last_checked": null,
+      "rank": 24
+    },
+    {
+      "domain": "jyzyapi.com",
+      "name": "金鹰资源站",
+      "url": "https://jyzyapi.com",
+      "api_guess": "https://jyzyapi.com/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 3,
+        "zy_rating": 4.4,
+        "zy_resource_count": 110878,
+        "zy_today_updates": 17
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://jyzyapi.com",
+            "status_code": 403,
+            "response_time_ms": 91.37,
+            "is_alive": true,
+            "error": "HTTP 403 (在线但受限)"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/jinyingziyuanzhan",
+          "description": "金鹰资源采集站，m3u8直链"
+        }
+      },
+      "last_checked": null,
+      "rank": 25
+    },
+    {
+      "domain": "api.guangsuapi.com",
+      "name": "光速资源站",
+      "url": "https://api.guangsuapi.com",
+      "api_guess": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 17,
+        "zy_rating": 4.3,
+        "zy_resource_count": 110878,
+        "zy_today_updates": 17
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.guangsuapi.com",
+            "status_code": 200,
+            "response_time_ms": 242.93,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/guangsuziyuanzhan",
+          "description": "光速加载资源站，m3u8直链"
+        }
+      },
+      "last_checked": null,
+      "rank": 26
+    },
+    {
+      "domain": "subocj.com",
+      "name": "速播资源站",
+      "url": "https://subocj.com",
+      "api_guess": "https://subocj.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 4,
+        "zy_rating": 4.4,
+        "zy_resource_count": 110815,
+        "zy_today_updates": 17
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://subocj.com",
+            "status_code": 403,
+            "response_time_ms": 100.18,
+            "is_alive": true,
+            "error": "HTTP 403 (在线但受限)"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/suboziyuanzhan",
+          "description": "速播资源采集站，JSON接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 27
+    },
+    {
+      "domain": "fqzy.me",
+      "name": "番茄资源站",
+      "url": "https://fqzy.me",
+      "api_guess": "https://fqzy.me/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4,
+        "zy_resource_count": 110645,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://fqzy.me",
+            "status_code": 200,
+            "response_time_ms": 1121.17,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/fanjiaziyuanzhan",
+          "description": "番茄资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 28
+    },
+    {
+      "domain": "hongniuzy2.com",
+      "name": "红牛资源站",
+      "url": "http://hongniuzy2.com",
+      "api_guess": "http://hongniuzy2.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 16,
+        "zy_rating": 4.5,
+        "zy_resource_count": 110302,
+        "zy_today_updates": 17
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "http://hongniuzy2.com",
+            "status_code": 200,
+            "response_time_ms": 234.06,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/hongniuziyuanzhan",
+          "description": "红牛资源采集站，m3u8直链，老牌稳定"
+        }
+      },
+      "last_checked": null,
+      "rank": 29
+    },
+    {
+      "domain": "haohuazy.com",
+      "name": "豪华资源站",
+      "url": "https://haohuazy.com",
+      "api_guess": "https://haohuazy.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.5,
+        "zy_resource_count": 109913,
+        "zy_today_updates": 17
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://haohuazy.com",
+            "status_code": 200,
+            "response_time_ms": 567.27,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/haohuaziyuanzhan",
+          "description": "豪华资源采集站，无广告无水印"
+        }
+      },
+      "last_checked": null,
+      "rank": 30
+    },
+    {
+      "domain": "huyazy.net",
+      "name": "虎牙资源站",
+      "url": "https://huyazy.net",
+      "api_guess": "https://huyazy.net/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 18,
+        "zy_rating": 4.4,
+        "zy_resource_count": 109818,
+        "zy_today_updates": 17
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://huyazy.net",
+            "status_code": 200,
+            "response_time_ms": 269.12,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/huyaziyuanzhan",
+          "description": "虎牙资源采集站，资源丰富"
+        }
+      },
+      "last_checked": null,
+      "rank": 31
+    },
+    {
+      "domain": "json.xingba222.com",
+      "name": "杏吧资源站",
+      "url": "https://json.xingba222.com",
+      "api_guess": "https://json.xingba222.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4,
+        "zy_resource_count": 109311,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://json.xingba222.com",
+            "status_code": 200,
+            "response_time_ms": 346.25,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/xingbaziyuanzhan",
+          "description": "杏吧资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 32
+    },
+    {
+      "domain": "jszyapi.com",
+      "name": "极速资源站",
+      "url": "https://jszyapi.com",
+      "api_guess": "https://jszyapi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 1,
+        "zy_rating": 4.4,
+        "zy_resource_count": 109145,
+        "zy_today_updates": 16
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://jszyapi.com",
+            "status_code": 403,
+            "response_time_ms": 89.73,
+            "is_alive": true,
+            "error": "HTTP 403 (在线但受限)"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/jisuziyuanzhan",
+          "description": "极速资源采集站，JSON接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 33
+    },
+    {
+      "domain": "m3u8.apiyhzy.com",
+      "name": "樱花资源站",
+      "url": "https://m3u8.apiyhzy.com",
+      "api_guess": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 20,
+        "zy_rating": 4.4,
+        "zy_resource_count": 102002,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://m3u8.apiyhzy.com",
+            "status_code": 500,
+            "response_time_ms": 336.31,
+            "is_alive": true,
+            "error": "在线（ziyuanzu 确认，本地检测: 500）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/yinghuaziyuanzhan",
+          "description": "樱花资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 34
+    },
+    {
+      "domain": "heiliaozyapi.com",
+      "name": "黑料资源站",
+      "url": "https://heiliaozyapi.com",
+      "api_guess": "https://heiliaozyapi.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 98780,
+        "zy_today_updates": 50
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://heiliaozyapi.com",
+            "status_code": 500,
+            "response_time_ms": 639.61,
+            "is_alive": true,
+            "error": "在线（ziyuanzu 确认，本地检测: 500）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/heiliaoziyuanzhan",
+          "description": "黑料资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 35
+    },
+    {
+      "domain": "p2100.net",
+      "name": "飘零影院资源站",
+      "url": "https://p2100.net",
+      "api_guess": "https://p2100.net/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 2,
+        "zy_rating": 4.4,
+        "zy_resource_count": 98019,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "down",
+          "health": {
+            "url": "https://p2100.net",
+            "status_code": 403,
+            "response_time_ms": 91.3,
+            "is_alive": true,
+            "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/piaolingyingyuanziyuanzhan",
+          "description": "飘零影院采集站，资源丰富"
+        }
+      },
+      "last_checked": null,
+      "rank": 36
+    },
+    {
+      "domain": "ffzy5.tv",
+      "name": "非凡资源站",
+      "url": "https://ffzy5.tv",
+      "api_guess": "https://ffzy5.tv/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 97851,
+        "zy_today_updates": 12
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://ffzy5.tv",
+            "status_code": 200,
+            "response_time_ms": 781.66,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/feifanziyuanzhan",
+          "description": "非凡资源采集站，JSON接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 37
+    },
+    {
+      "domain": "www.mdzyapi.com",
+      "name": "魔都资源站",
+      "url": "https://www.mdzyapi.com",
+      "api_guess": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.5,
+        "zy_resource_count": 87456,
+        "zy_today_updates": 17
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "down",
+          "health": {
+            "url": "https://www.mdzyapi.com",
+            "status_code": 200,
+            "response_time_ms": 397.77,
+            "is_alive": true,
+            "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/modouziyuanzhan",
+          "description": "魔都资源采集站，资源丰富稳定"
+        }
+      },
+      "last_checked": null,
+      "rank": 38
+    },
+    {
+      "domain": "api.xiaojizy.live",
+      "name": "小鸡资源站",
+      "url": "https://api.xiaojizy.live",
+      "api_guess": "https://api.xiaojizy.live/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 15,
+        "zy_rating": 4.1,
+        "zy_resource_count": 80640,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.xiaojizy.live",
+            "status_code": 200,
+            "response_time_ms": 196.25,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/xiaojiziyuanzhan",
+          "description": "小鸡资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 39
+    },
+    {
+      "domain": "tyyszyapi.com",
+      "name": "天涯影视资源站",
+      "url": "https://tyyszyapi.com",
+      "api_guess": "https://tyyszyapi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 69330,
+        "zy_today_updates": 13
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://tyyszyapi.com",
+            "status_code": 200,
+            "response_time_ms": 472.1,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/tianyayingshiziyuanzhan",
+          "description": "天涯影视资源采集站，稳定可靠"
+        }
+      },
+      "last_checked": null,
+      "rank": 40
+    },
+    {
+      "domain": "360zy.com",
+      "name": "360资源站",
+      "url": "https://360zy.com",
+      "api_guess": "https://360zy.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.5,
+        "zy_resource_count": 69275,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://360zy.com",
+            "status_code": 200,
+            "response_time_ms": 931.85,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/360ziyuanzhan",
+          "description": "360资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 41
+    },
+    {
+      "domain": "ikunzyapi.com",
+      "name": "爱坤资源站",
+      "url": "https://ikunzyapi.com",
+      "api_guess": "https://ikunzyapi.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4,
+        "zy_resource_count": 66683,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://ikunzyapi.com",
+            "status_code": 200,
+            "response_time_ms": 517.74,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/aikunziyuanzhan",
+          "description": "爱坤资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 42
+    },
+    {
+      "domain": "iqiyizyapi.com",
+      "name": "爱奇艺资源站",
+      "url": "https://iqiyizyapi.com",
+      "api_guess": "https://iqiyizyapi.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 66369,
+        "zy_today_updates": 15
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://iqiyizyapi.com",
+            "status_code": 200,
+            "response_time_ms": 2083.21,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/aiqiyiziyuanzhan",
+          "description": "爱奇艺资源采集站，资源丰富"
+        }
+      },
+      "last_checked": null,
+      "rank": 43
+    },
+    {
+      "domain": "hsckzy888.com",
+      "name": "黄色仓库资源",
+      "url": "https://hsckzy888.com",
+      "api_guess": "https://hsckzy888.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 13,
+        "zy_rating": 4.2,
+        "zy_resource_count": 64442,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://hsckzy888.com",
+            "status_code": 200,
+            "response_time_ms": 187.74,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/huangsecangkuziyuan",
+          "description": "黄色仓库资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 44
+    },
+    {
+      "domain": "jipinvip1.com",
+      "name": "新极品资源站",
+      "url": "https://jipinvip1.com",
+      "api_guess": "https://jipinvip1.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.8,
+        "zy_resource_count": 56144,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://jipinvip1.com",
+            "status_code": 200,
+            "response_time_ms": 490.85,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/xinjipinziyuanzhan",
+          "description": "新极品资源采集站，无广告无水印秒播"
+        }
+      },
+      "last_checked": null,
+      "rank": 45
+    },
+    {
+      "domain": "api.douapi.cc",
+      "name": "豆豆资源站",
+      "url": "https://api.douapi.cc",
+      "api_guess": "https://api.douapi.cc/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 8,
+        "zy_rating": 4,
+        "zy_resource_count": 54823,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.douapi.cc",
+            "status_code": 403,
+            "response_time_ms": 164.03,
+            "is_alive": true,
+            "error": "HTTP 403 (在线但受限)"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/doudouziyuanzhan",
+          "description": "豆豆资源采集站"
+        }
+      },
+      "last_checked": null,
+      "rank": 46
+    },
+    {
+      "domain": "www.jingpinx.com",
+      "name": "精品X资源站",
+      "url": "https://www.jingpinx.com",
+      "api_guess": "https://www.jingpinx.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 52951,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.jingpinx.com",
+            "status_code": 200,
+            "response_time_ms": 1054.51,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/jingpinxziyuanzhan",
+          "description": "精品X资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 47
+    },
+    {
+      "domain": "caiji.semaozy.net",
+      "name": "色猫资源站",
+      "url": "https://caiji.semaozy.net",
+      "api_guess": "https://caiji.semaozy.net/inc/api.php",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 19,
+        "zy_rating": 4.2,
+        "zy_resource_count": 50000,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "down",
+          "health": {
+            "url": "https://caiji.semaozy.net",
+            "status_code": 200,
+            "response_time_ms": 326.37,
+            "is_alive": true,
+            "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/semaoziyuanzhan",
+          "description": "色猫资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 48
+    },
+    {
+      "domain": "dadiapi.com",
+      "name": "大地资源站",
+      "url": "https://dadiapi.com",
+      "api_guess": "https://dadiapi.com/api.php",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.1,
+        "zy_resource_count": 50000,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "down",
+          "health": {
+            "url": "https://dadiapi.com",
+            "status_code": 200,
+            "response_time_ms": 833.43,
+            "is_alive": true,
+            "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/dadiziyuanzhan",
+          "description": "大地资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 49
+    },
+    {
+      "domain": "api.apibdzy.com",
+      "name": "百度云资源站",
+      "url": "https://api.apibdzy.com",
+      "api_guess": "https://api.apibdzy.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 48126,
+        "zy_today_updates": 3
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.apibdzy.com",
+            "status_code": 200,
+            "response_time_ms": 443.07,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/baiduyunziyuanzhan",
+          "description": "百度云资源采集站，资源丰富稳定"
+        }
+      },
+      "last_checked": null,
+      "rank": 50
+    },
+    {
+      "domain": "api.ddapi.cc",
+      "name": "滴滴资源站",
+      "url": "https://api.ddapi.cc",
+      "api_guess": "https://api.ddapi.cc/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4,
+        "zy_resource_count": 44118,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.ddapi.cc",
+            "status_code": 403,
+            "response_time_ms": 527.17,
+            "is_alive": true,
+            "error": "HTTP 403 (在线但受限)"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/didiziyuanzhan",
+          "description": "滴滴资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 51
+    },
+    {
+      "domain": "91md.me",
+      "name": "麻豆资源站",
+      "url": "https://91md.me",
+      "api_guess": "https://91md.me/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 37495,
+        "zy_today_updates": 25
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://91md.me",
+            "status_code": 200,
+            "response_time_ms": 346.37,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/madouziyuanzhan",
+          "description": "麻豆资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 52
+    },
+    {
+      "domain": "api.maoyanapi.top",
+      "name": "猫眼资源",
+      "url": "https://api.maoyanapi.top",
+      "api_guess": "https://api.maoyanapi.top/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 33824,
+        "zy_today_updates": 30
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.maoyanapi.top",
+            "status_code": 200,
+            "response_time_ms": 685.45,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/maoyanziyuan",
+          "description": "猫眼资源采集站，稳定可靠"
+        }
+      },
+      "last_checked": null,
+      "rank": 53
+    },
+    {
+      "domain": "www.msnii.com",
+      "name": "美少女资源站",
+      "url": "https://www.msnii.com",
+      "api_guess": "https://www.msnii.com/api/json.php",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 6,
+        "zy_rating": 4,
+        "zy_resource_count": 24752,
+        "zy_today_updates": 12
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.msnii.com",
+            "status_code": 200,
+            "response_time_ms": 155.96,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/meishaonvziyuanzhan",
+          "description": "美少女资源采集站"
+        }
+      },
+      "last_checked": null,
+      "rank": 54
+    },
+    {
+      "domain": "www.gdlsp.com",
+      "name": "香X儿资源站",
+      "url": "https://www.gdlsp.com",
+      "api_guess": "https://www.gdlsp.com/api/json.php",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 7,
+        "zy_rating": 4,
+        "zy_resource_count": 23787,
+        "zy_today_updates": 12
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.gdlsp.com",
+            "status_code": 200,
+            "response_time_ms": 162.6,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/xiangxerziyuanzhan",
+          "description": "香X儿资源采集站"
+        }
+      },
+      "last_checked": null,
+      "rank": 55
+    },
+    {
+      "domain": "www.pgxdy.com",
+      "name": "黄av资源站",
+      "url": "https://www.pgxdy.com",
+      "api_guess": "https://www.pgxdy.com/api/json.php",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4,
+        "zy_resource_count": 23625,
+        "zy_today_updates": 12
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.pgxdy.com",
+            "status_code": 200,
+            "response_time_ms": 437.34,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/huangavziyuanzhan",
+          "description": "黄av资源采集站"
+        }
+      },
+      "last_checked": null,
+      "rank": 56
+    },
+    {
+      "domain": "www.xrbsp.com",
+      "name": "X水机资源站",
+      "url": "https://www.xrbsp.com",
+      "api_guess": "https://www.xrbsp.com/api/json.php",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9,
+        "zy_rating": 4,
+        "zy_resource_count": 23465,
+        "zy_today_updates": 12
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.xrbsp.com",
+            "status_code": 200,
+            "response_time_ms": 171.39,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/xshuijiziyuanzhan",
+          "description": "X水机资源采集站"
+        }
+      },
+      "last_checked": null,
+      "rank": 57
+    },
+    {
+      "domain": "www.kxgav.com",
+      "name": "白嫖资源站",
+      "url": "https://www.kxgav.com",
+      "api_guess": "https://www.kxgav.com/api/json.php",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 12,
+        "zy_rating": 4,
+        "zy_resource_count": 23459,
+        "zy_today_updates": 12
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.kxgav.com",
+            "status_code": 200,
+            "response_time_ms": 180.75,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/baipiaoziyuanzhan",
+          "description": "白嫖资源采集站"
+        }
+      },
+      "last_checked": null,
+      "rank": 58
+    },
+    {
+      "domain": "api.vnzyz.com",
+      "name": "越南资源站",
+      "url": "https://api.vnzyz.com",
+      "api_guess": "https://api.vnzyz.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 11,
+        "zy_rating": 4.1,
+        "zy_resource_count": 13101,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.vnzyz.com",
+            "status_code": 200,
+            "response_time_ms": 177.06,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/yuenanziyuanzhan",
+          "description": "越南资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 59
+    },
+    {
+      "domain": "www.xxibaozyw.com",
+      "name": "细胞网资源站",
+      "url": "https://www.xxibaozyw.com",
+      "api_guess": "https://www.xxibaozyw.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 12507,
+        "zy_today_updates": 11
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.xxibaozyw.com",
+            "status_code": null,
+            "response_time_ms": null,
+            "is_alive": true,
+            "error": "在线（ziyuanzu 确认，本地检测: Connection Error）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/xibaowangziyuanzhan",
+          "description": "细胞网资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 60
+    },
+    {
+      "domain": "www.xiangjiaozyw.com",
+      "name": "香蕉资源站",
+      "url": "https://www.xiangjiaozyw.com",
+      "api_guess": "https://www.xiangjiaozyw.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.2,
+        "zy_resource_count": 12491,
+        "zy_today_updates": 9
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://www.xiangjiaozyw.com",
+            "status_code": null,
+            "response_time_ms": null,
+            "is_alive": true,
+            "error": "在线（ziyuanzu 确认，本地检测: Connection Error）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/xiangjiaoziyuanzhan",
+          "description": "香蕉资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 61
+    },
+    {
+      "domain": "bhziyuan.com",
+      "name": "百花资源站",
+      "url": "https://bhziyuan.com",
+      "api_guess": "https://bhziyuan.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 11523,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "down",
+          "health": {
+            "url": "https://bhziyuan.com",
+            "status_code": 200,
+            "response_time_ms": 638.06,
+            "is_alive": true,
+            "error": "在线（本地检测恢复，ziyuanzu 仍显示 down）"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/baihuaziyuanzhan",
+          "description": "百花资源采集站，提供影视资源API接口"
+        }
+      },
+      "last_checked": null,
+      "rank": 62
+    },
+    {
+      "domain": "dduotv01.top",
+      "name": "多多影视",
+      "url": "https://dduotv01.top/",
+      "api_guess": "https://dduotv01.top/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "duoduo-yingshi",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "unknown",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "pending",
+            "last_checked": "2026-11-27",
+            "method": "manual",
+            "notes": "按维护者提供的名称、网址、简介及五星要求收录。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 63
+    },
+    {
+      "domain": "haopianwang.com",
+      "name": "好片严选",
+      "url": "https://haopianwang.com",
+      "api_guess": "https://haopianwang.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "haopianwang",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "unknown",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "pending",
+            "last_checked": "2026-11-27",
+            "method": "manual",
+            "notes": "按维护者提供的名称、网址、简介及五星要求收录。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 64
+    },
+    {
+      "domain": "www.kankanya.me",
+      "name": "看看鸭",
+      "url": "https://www.kankanya.me/",
+      "api_guess": "https://www.kankanya.me/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "kankanya",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-10-23",
+            "method": "manual",
+            "notes": "按维护者要求收录，五星，简介为“高清无广告新站”；尚未独立验证播放及广告情况。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 65
+    },
+    {
+      "domain": "gaze.red",
+      "name": "注视影视",
+      "url": "https://gaze.red/",
+      "api_guess": "https://gaze.red/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "gaze-red",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-06-13",
+            "method": "manual",
+            "notes": "用户推荐资源，主打国内海外影视剧资源；提交说明为需梯子访问，内容来源、版权状态与站点安全性需要持续观察。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 66
+    },
+    {
+      "domain": "www.duonaovod.com",
+      "name": "多瑙影视",
+      "url": "https://www.duonaovod.com",
+      "api_guess": "https://www.duonaovod.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "duonao-video",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-09-12",
+            "method": "manual",
+            "notes": "维护者确认网站已无法访问；从精选在线影视列表下架，并保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 67
+    },
+    {
+      "domain": "www.tdgo.shop",
+      "name": "白嫖者联盟",
+      "url": "https://www.tdgo.shop",
+      "api_guess": "https://www.tdgo.shop/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "tdgo",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-04",
+            "method": "manual",
+            "notes": "根据新截图更新：同一网址原收录为火车太堵，现按截图展示名调整为白嫖者联盟；推荐指数 5 星，测评备注为热门热播剧，无广告速度快（需梯子）；截图状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 68
+    },
+    {
+      "domain": "ddmf.net",
+      "name": "蛋蛋魔法",
+      "url": "https://ddmf.net",
+      "api_guess": "https://ddmf.net/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "ddmf",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-04",
+            "method": "manual",
+            "notes": "根据用户补充更新简介：国内外热播剧，有福利伦理片（需梯子）；截图状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 69
+    },
+    {
+      "domain": "www.appmovie.art",
+      "name": "APP影院",
+      "url": "https://www.appmovie.art",
+      "api_guess": "https://www.appmovie.art/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "appmovie",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-04",
+            "method": "manual",
+            "notes": "根据截图信息收录：推荐指数 5 星，测评备注为国内外热播剧，纯净无广告；截图状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 70
+    },
+    {
+      "domain": "kuhh4jo.com",
+      "name": "爱电影",
+      "url": "https://kuhh4jo.com",
+      "api_guess": "https://kuhh4jo.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "ai-movie",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-06-19",
+            "method": "manual",
+            "notes": "根据截图信息收录：推荐指数 5 星，测评备注为最新热门电影/电视剧；截图状态不作为本项目状态依据，后续需要补充访问速度、广告干扰、版权和安全风险验证。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 71
+    },
+    {
+      "domain": "www.vv3nwjk.com",
+      "name": "金牌影视",
+      "url": "https://www.vv3nwjk.com",
+      "api_guess": "https://www.vv3nwjk.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "jpyy",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-09-30",
+            "method": "manual",
+            "notes": "维护者反馈网站已无法访问；从精选在线影视列表下架，并保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 72
+    },
+    {
+      "domain": "www.aeete.com",
+      "name": "Auete影视",
+      "url": "https://www.aeete.com",
+      "api_guess": "https://www.aeete.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "auete-video",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-18",
+            "method": "manual",
+            "notes": "根据用户补充将访问地址从 https://au1080.com 更新为 https://www.aeete.com；推荐指数 5 星，测评备注为蓝光超清精品影视，发布页https://auete.pro；后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 73
+    },
+    {
+      "domain": "dyrs.tv",
+      "name": "电影人生",
+      "url": "https://dyrs.tv",
+      "api_guess": "https://dyrs.tv/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "dyrs",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-04",
+            "method": "manual",
+            "notes": "根据截图信息收录：推荐指数 5 星，测评备注为高清电影在线观看；截图状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 74
+    },
+    {
+      "domain": "www.netflixgc.com",
+      "name": "奈飞工厂",
+      "url": "https://www.netflixgc.com",
+      "api_guess": "https://www.netflixgc.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "netflixgc",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-04",
+            "method": "manual",
+            "notes": "根据截图信息收录：推荐指数 5 星，测评备注为最新美剧，无广告（需梯子）；截图状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 75
+    },
+    {
+      "domain": "www.nivod.vip",
+      "name": "泥视频",
+      "url": "https://www.nivod.vip",
+      "api_guess": "https://www.nivod.vip/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "nivod",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-09-30",
+            "method": "manual",
+            "notes": "维护者反馈网站已无法访问；从精选在线影视列表下架，并保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 76
+    },
+    {
+      "domain": "www.ppnix.com",
+      "name": "PPnix",
+      "url": "https://www.ppnix.com/cn/",
+      "api_guess": "https://www.ppnix.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "ppnix",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-10-01",
+            "method": "manual",
+            "notes": "根据用户补充重新收录；页面可打开并列出电影、电视剧。推荐指数 5 星，简介：在线观看电影电视剧。后续由 GitHub Actions 持续检测可用性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 77
+    },
+    {
+      "domain": "www.hhkan2.com",
+      "name": "好好看",
+      "url": "https://www.hhkan2.com/",
+      "api_guess": "https://www.hhkan2.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "haohaokan",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-18",
+            "method": "manual",
+            "notes": "根据用户补充更新简介为4K高清Netflix新剧（可访问需梯子）；提交状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 78
+    },
+    {
+      "domain": "ifn.watch",
+      "name": "IFN",
+      "url": "https://ifn.watch/register?code=8B1EF6",
+      "api_guess": "https://ifn.watch/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "ifn",
+          "access": {
+            "requires_login": true,
+            "free_level": "partly_free",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-10-10",
+            "method": "manual",
+            "notes": "维护者反馈 IFN 已删除；从精选在线影视列表下架，并保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 79
+    },
+    {
+      "domain": "fdzys.com",
+      "name": "饭搭子影视",
+      "url": "https://fdzys.com",
+      "api_guess": "https://fdzys.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "fdzys",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-08",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：饭搭子影视（https://fdzys.com，推荐指数 5 星，简介：最新热门电影电视剧动漫综艺）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 80
+    },
+    {
+      "domain": "www.lsjys11.com",
+      "name": "SA视频",
+      "url": "https://www.lsjys11.com/",
+      "api_guess": "https://www.lsjys11.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "sa-video",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-08",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：SA视频（https://www.lsjys11.com/，推荐指数 5 星，简介：最新电影电视剧动漫综艺）；本次页面探测超时，暂不据此判定可用性，后续由 GitHub Actions 自动检测，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 81
+    },
+    {
+      "domain": "www.dandanqi.cc",
+      "name": "蛋蛋奇",
+      "url": "https://www.dandanqi.cc/",
+      "api_guess": "https://www.dandanqi.cc/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "dandanqi",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-09-12",
+            "method": "manual",
+            "notes": "根据维护者复核，网站已无法访问，于 2026-09-12 从精选在线影视列表下架。保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 82
+    },
+    {
+      "domain": "yingshidaquan.top",
+      "name": "影视大全",
+      "url": "https://yingshidaquan.top/",
+      "api_guess": "https://yingshidaquan.top/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "yingshidaquan",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-09-12",
+            "method": "manual",
+            "notes": "根据维护者复核，网站已无法访问，于 2026-09-12 从精选在线影视列表下架。保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 83
+    },
+    {
+      "domain": "www.juzong01.me",
+      "name": "剧踪影院",
+      "url": "https://www.juzong01.me/",
+      "api_guess": "https://www.juzong01.me/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "juzong",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：剧踪影院（https://www.juzong01.me/，推荐指数 5 星，简介：海内外 SVIP 超前更新）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 84
+    },
+    {
+      "domain": "jianyunys.com",
+      "name": "简云影视",
+      "url": "https://jianyunys.com/",
+      "api_guess": "https://jianyunys.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "jianyunys",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：简云影视（https://jianyunys.com/，推荐指数 5 星，简介：纯净无广告/1080P高清秒播）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 85
+    },
+    {
+      "domain": "4k01.pianku.online",
+      "name": "片库",
+      "url": "https://4k01.pianku.online/",
+      "api_guess": "https://4k01.pianku.online/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "pianku",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：片库（https://4k01.pianku.online/，推荐指数 5 星，简介：纯净无广告/1080P高清秒播）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 86
+    },
+    {
+      "domain": "www.77dpw.vip",
+      "name": "66 大片网",
+      "url": "https://www.77dpw.vip/",
+      "api_guess": "https://www.77dpw.vip/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "66-dapianwang",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：66 大片网（https://www.77dpw.vip/，推荐指数 5 星，简介：免费电影在线观看）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 87
+    },
+    {
+      "domain": "www.didahd.xyz",
+      "name": "嘀嗒影视",
+      "url": "https://www.didahd.xyz/",
+      "api_guess": "https://www.didahd.xyz/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "didahd",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：嘀嗒影视（https://www.didahd.xyz/，推荐指数 5 星，简介：高分电影聚集地，超清秒播）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 88
+    },
+    {
+      "domain": "zhuiying3.cc",
+      "name": "追影",
+      "url": "https://zhuiying3.cc/",
+      "api_guess": "https://zhuiying3.cc/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "zhuiying",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：追影（https://zhuiying3.cc/，推荐指数 5 星，简介：蓝光高清、无广告免费在线秒播）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 89
+    },
+    {
+      "domain": "wbbb1.com",
+      "name": "歪比巴卜",
+      "url": "https://wbbb1.com/",
+      "api_guess": "https://wbbb1.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "wbbb",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：歪比巴卜（https://wbbb1.com/，推荐指数 5 星，简介：高清视频免费在线观看）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 90
+    },
+    {
+      "domain": "www.kxyy1.cc",
+      "name": "开心影院",
+      "url": "https://www.kxyy1.cc/",
+      "api_guess": "https://www.kxyy1.cc/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "kxyy",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：开心影院（https://www.kxyy1.cc/，推荐指数 5 星，简介：最新电影热播电视剧）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 91
+    },
+    {
+      "domain": "dhvideo.cc",
+      "name": "豆花电影网",
+      "url": "https://dhvideo.cc/",
+      "api_guess": "https://dhvideo.cc/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "dhvideo",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：豆花电影网（https://dhvideo.cc/，推荐指数 5 星，简介：最新免费电影_在线观看）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 92
+    },
+    {
+      "domain": "zip0.com",
+      "name": "ZIP0",
+      "url": "https://zip0.com/?r=KBDIG8",
+      "api_guess": "https://zip0.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "zip0",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-09-06",
+            "method": "manual",
+            "notes": "根据用户补充将 ZIP0 链接从 https://zip0.com/ 更新为 https://zip0.com/?r=KBDIG8；后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 93
+    },
+    {
+      "domain": "www.kkys14.com",
+      "name": "可可影视",
+      "url": "https://www.kkys14.com/",
+      "api_guess": "https://www.kkys14.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "103-39-111-180-29",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-09-13",
+            "method": "manual",
+            "notes": "维护者 @laoma2053 已通过 ok 确认收录。 测试信息：2026-9-10，中国大陆。 提交者风险说明：部分视频有广"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 94
+    },
+    {
+      "domain": "tv.lxyy.club",
+      "name": "洛雪TV",
+      "url": "https://tv.lxyy.club/",
+      "api_guess": "https://tv.lxyy.club/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "tv-lxyy-club-36",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-10-03",
+            "method": "manual",
+            "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-10-03，中国大陆。 提交者风险说明：广告：无广告、无弹窗、无强制跳转。\n跳转/诱导下载：无。不托管任何影视文件，也不提供在线播放，仅索引第三方网盘（夸克 / 百度）公开分享链接。\n隐私：无需注册登录，不收集手机号等个人信息。\n支付：完全免费，无任何付费或诱导充值。\n版权：所索引的网盘资源由网友分享，可能包含未经授权的内容，此项如实标注为「中-高」。\n利益关系披露：提交者本人为该站站长，与本站存在直接利益关系，特此披露。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 95
+    },
+    {
+      "domain": "www.kanmovie.com",
+      "name": "西瓜影视",
+      "url": "https://www.kanmovie.com/",
+      "api_guess": "https://www.kanmovie.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "kanmovie-com-34",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-10-10",
+            "method": "manual",
+            "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-10-1，中国大陆。 提交者风险说明：目前没有发现跳转广告诱导下载隐私版权和支付相关的风险"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 96
+    },
+    {
+      "domain": "cxys1.top",
+      "name": "创享影视",
+      "url": "https://cxys1.top/",
+      "api_guess": "https://cxys1.top/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 5.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "ys-cxkjg-cn-39",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-10-10",
+            "method": "manual",
+            "notes": "维护者 @laoma528 已在 Issue #39 回复 ok 确认收录。提交者测试信息：2026-10-04 中国大陆。提交者风险说明：切勿相信视频中的广告。2026-10-10 人工打开 HTTPS 首页确认可访问；未独立验证播放速度和广告情况。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 97
+    },
+    {
+      "domain": "101movies.pages.dev",
+      "name": "101Movies",
+      "url": "https://101movies.pages.dev/",
+      "api_guess": "https://101movies.pages.dev/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.8,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "101movies-pages-dev-62",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-11-23",
+            "method": "manual",
+            "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-11-23，海外 / 中国大陆均可直接访问。 提交者风险说明：开源地址：https://github.com/dexterchock/101movies （代码完全开源，支持 Cloudflare Pages 一键自建）\n广告与跳转：无任何广告、无弹窗、无诱导下载。\n隐私与支付：完全免费，免注册登录，历史记录和收藏默认存本地，支持用四位数临时配对码在电视、手机和电脑间同步，电脑端全屏还能开 WebGPU 超分。\n版权风险：站点本身不存储视频文件，播放流实时聚合自公开第三方采集站接口，版权风险为中到高（部分第三方采集源自带的切片里可能会有几秒钟水印）。\n利益关系披露：本人是该开源项目和演示站的开发者，平时自己看片用，顺便自荐分享一下。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 98
+    },
+    {
+      "domain": "novipnoad.org",
+      "name": "No影视",
+      "url": "https://novipnoad.org/",
+      "api_guess": "https://novipnoad.org/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "no-video",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-10",
+            "method": "manual",
+            "notes": "根据用户补充将访问地址从 https://www.novipnoad.cc/ 更新为 https://novipnoad.org/；主打海外影视剧资源，内容来源、版权状态与站点安全性需要持续观察。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 99
+    },
+    {
+      "domain": "www.sotvla.cc",
+      "name": "搜TV啦",
+      "url": "https://www.sotvla.cc/",
+      "api_guess": "https://www.sotvla.cc/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "sotvla",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-06-13",
+            "method": "manual",
+            "notes": "用户推荐资源，主打国内海外高清影视剧资源；内容来源、版权状态与站点安全性需要持续观察。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 100
+    },
+    {
+      "domain": "xlys.me",
+      "name": "雪落影视",
+      "url": "https://xlys.me/",
+      "api_guess": "https://xlys.me/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "xlys",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-09-30",
+            "method": "manual",
+            "notes": "维护者反馈网站已无法访问；从精选在线影视列表下架，并保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 101
+    },
+    {
+      "domain": "iyf.tv",
+      "name": "爱壹帆",
+      "url": "https://iyf.tv",
+      "api_guess": "https://iyf.tv/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "iyf",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-18",
+            "method": "manual",
+            "notes": "根据用户补充更新：推荐指数调整为 4 星，简介为海外华人影视站（需梯子/有VIP限制）；后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 102
+    },
+    {
+      "domain": "libviobd.com",
+      "name": "LIBVIO",
+      "url": "https://libviobd.com",
+      "api_guess": "https://libviobd.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "libvio",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-06-19",
+            "method": "manual",
+            "notes": "根据截图信息收录：推荐指数 4 星，测评备注为海外影视的老牌网站，发布页www.libvio.app；截图状态不作为本项目状态依据，后续需要补充访问速度、广告干扰、版权和安全风险验证。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 103
+    },
+    {
+      "domain": "www.dbku.tv",
+      "name": "独播库",
+      "url": "https://www.dbku.tv",
+      "api_guess": "https://www.dbku.tv/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "dbku",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-04",
+            "method": "manual",
+            "notes": "根据截图信息收录：推荐指数 4 星，测评备注为页面无广告，纯净；截图状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 104
+    },
+    {
+      "domain": "www.ymck.pro",
+      "name": "影猫仓库",
+      "url": "https://www.ymck.pro",
+      "api_guess": "https://www.ymck.pro/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "yingmao-cangku",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-12",
+            "method": "manual",
+            "notes": "根据用户补充收录：推荐指数 4 星，简介为热门影视剧，有广告能接受；提交状态不作为本项目状态依据，后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 105
+    },
+    {
+      "domain": "www.yingshiso.link",
+      "name": "光速影视",
+      "url": "https://www.yingshiso.link/",
+      "api_guess": "https://www.yingshiso.link/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "guangsu-yingshi",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "removed",
+            "last_checked": "2026-09-12",
+            "method": "manual",
+            "notes": "根据维护者复核，网站已无法访问，于 2026-09-12 从精选在线影视列表下架。保留资源记录与历史验证信息。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 106
+    },
+    {
+      "domain": "zndy.top",
+      "name": "宅男影视",
+      "url": "https://zndy.top/",
+      "api_guess": "https://zndy.top/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "zndy",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充收录在线影视资源：宅男影视（https://zndy.top/，推荐指数 4 星，简介：想看就看）；提交状态不作为本项目状态依据，后续由 GitHub Actions 自动检测可用性，并持续观察版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 107
+    },
+    {
+      "domain": "www.aipan.me",
+      "name": "爱盼",
+      "url": "https://www.aipan.me/",
+      "api_guess": "https://www.aipan.me/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "aipan-me-25",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-09-05",
+            "method": "manual",
+            "notes": "维护者 @laoma2053 已通过 ok 确认收录。 测试信息：2026-09-05，中国大陆。 提交者风险说明：无广告、无弹窗、无诱导下载；免登录、无支付环节；资源链接聚合自公开网络，本站不存储文件，版权风险与同类网盘搜索站相同。利益披露：提交人为站点运营者本人。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 108
+    },
+    {
+      "domain": "skr.skr1.cc",
+      "name": "樱之空",
+      "url": "https://skr.skr1.cc:666/",
+      "api_guess": "https://skr.skr1.cc/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "skr-skr1-cc-9",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-18",
+            "method": "manual",
+            "notes": "维护者 @laoma2053 已通过 ok 确认收录。 测试信息：2026-07-18 ，中国大陆。 提交者风险说明：网站侧栏会出现广告横幅，不影响正常观看\n\n大多数视频资源无广告，少数动漫的特定线路的资源可能出现广告"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 109
+    },
+    {
+      "domain": "yingxivod.com",
+      "name": "影夕视频",
+      "url": "https://yingxivod.com/",
+      "api_guess": "https://yingxivod.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 4.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "yingxivod-com-53",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-11-04",
+            "method": "manual",
+            "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-11-04，美国东部。 提交者风险说明：版权：内容聚合自网络公开搜索结果，版权归原权利方，播放页有滚动免责声明（仅供学习交流）。广告/跳转：无弹窗、无诱导下载、无强制跳转，播放页有一个滚动提示条。支付：全站免费观看，无会员、无付费项目。隐私：无需注册即可观看。利益关系披露：提交人是该站运营团队成员，本次为自荐收录。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 110
+    },
+    {
+      "domain": "www.czzymovie.com",
+      "name": "厂长资源",
+      "url": "https://www.czzymovie.com",
+      "api_guess": "https://www.czzymovie.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 3.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "czzymovie",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-06-19",
+            "method": "manual",
+            "notes": "根据截图信息收录：推荐指数 3 星，测评备注为高清、秒播不卡顿，有广告；截图状态不作为本项目状态依据，后续需要补充访问速度、广告干扰、版权和安全风险验证。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 111
+    },
+    {
+      "domain": "www.nfyingshi.com",
+      "name": "奈菲影视",
+      "url": "https://www.nfyingshi.com",
+      "api_guess": "https://www.nfyingshi.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 3.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "nfyingshi",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-07-18",
+            "method": "manual",
+            "notes": "根据用户补充更新：推荐指数调整为 3 星，简介为热门美剧（需梯子/有VIP限制）；后续由自动检测刷新可访问状态。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 112
+    },
+    {
+      "domain": "www1.aikanbot.com",
+      "name": "爱看机器人",
+      "url": "https://www1.aikanbot.com",
+      "api_guess": "https://www1.aikanbot.com/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 3.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "aikanbot",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-09",
+            "method": "manual",
+            "notes": "根据用户补充将推荐指数从 5 星调整为 3 星，简介更新为热门电影电视剧（有跳转广告）；后续由自动检测刷新可访问状态，并持续观察广告跳转、版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 113
+    },
+    {
+      "domain": "www.4kvm.cc",
+      "name": "4k影视",
+      "url": "https://www.4kvm.cc/",
+      "api_guess": "https://www.4kvm.cc/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 3.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "awesome"
+      ],
+      "source_meta": {
+        "awesome": {
+          "id": "4kvm-cc-18",
+          "access": {
+            "requires_login": false,
+            "free_level": "unknown",
+            "regions": [
+              "GLOBAL"
+            ]
+          },
+          "risks": {
+            "copyright": "high",
+            "safety": "medium",
+            "privacy": "unknown",
+            "payment": "unknown"
+          },
+          "verification": {
+            "status": "caution",
+            "last_checked": "2026-08-29",
+            "method": "manual",
+            "notes": "根据用户补充将 4k影视推荐指数从 4 星调整为 3 星，简介更新为有广告能接受（需梯子/VIP限制）；后续由 GitHub Actions 自动检测可用性，并持续观察广告、VIP限制、版权状态与站点安全性。"
+          }
+        }
+      },
+      "last_checked": null,
+      "rank": 114
+    },
+    {
+      "domain": "csp_douban",
+      "name": "📢龙马精神、金戈铁马、骏马迎春、马行千里！",
+      "url": "https://csp_douban/",
+      "api_guess": "https://csp_douban/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫",
+        "tvbox:讴歌"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 115
+    },
+    {
+      "domain": "csp_ygp",
+      "name": "🐼┃豆瓣┃预告",
+      "url": "https://csp_ygp/",
+      "api_guess": "https://csp_ygp/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 116
+    },
+    {
+      "domain": "csp_config",
+      "name": "🐼┃配置┃中心",
+      "url": "https://csp_config/",
+      "api_guess": "https://csp_config/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫",
+        "tvbox:讴歌"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 117
+    },
+    {
+      "domain": "csp_panmarket",
+      "name": "🐼┃网盘┃应用",
+      "url": "https://csp_panmarket/",
+      "api_guess": "https://csp_panmarket/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 118
+    },
+    {
+      "domain": "csp_alllive",
+      "name": "📽️┃一直播┃LIVE",
+      "url": "https://csp_alllive/",
+      "api_guess": "https://csp_alllive/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 119
+    },
+    {
+      "domain": "csp_duopan",
+      "name": "🖍︎┃蜡笔┃影视",
+      "url": "https://csp_duopan/",
+      "api_guess": "https://csp_duopan/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:老刘备",
+        "tvbox:肥猫",
+        "tvbox:讴歌"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 120
+    },
+    {
+      "domain": "csp_apprj",
+      "name": "🏜┃潮流┃APP",
+      "url": "https://csp_apprj/",
+      "api_guess": "https://csp_apprj/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 121
+    },
+    {
+      "domain": "csp_appqi",
+      "name": "🐼┃肥猫┃APP",
+      "url": "https://csp_appqi/",
+      "api_guess": "https://csp_appqi/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 122
+    },
+    {
+      "domain": "csp_appdrama2",
+      "name": "✌️┃再来┃APP",
+      "url": "https://csp_appdrama2/",
+      "api_guess": "https://csp_appdrama2/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 123
+    },
+    {
+      "domain": "csp_hxq",
+      "name": "⭕┃韩圈 ┃APP",
+      "url": "https://csp_hxq/",
+      "api_guess": "https://csp_hxq/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 124
+    },
+    {
+      "domain": "csp_appyqk",
+      "name": "👀┃一起┃APP",
+      "url": "https://csp_appyqk/",
+      "api_guess": "https://csp_appyqk/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 125
+    },
+    {
+      "domain": "csp_gulu",
+      "name": "🕊┃︎咕噜┃APP",
+      "url": "https://csp_gulu/",
+      "api_guess": "https://csp_gulu/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 126
+    },
+    {
+      "domain": "csp_appget",
+      "name": "🫛┃蔬菜┃APP",
+      "url": "https://csp_appget/",
+      "api_guess": "https://csp_appget/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:小马",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 127
+    },
+    {
+      "domain": "csp_jpys",
+      "name": "🥇️┃金牌┃影视",
+      "url": "https://csp_jpys/",
+      "api_guess": "https://csp_jpys/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 128
+    },
+    {
+      "domain": "csp_jianpian",
+      "name": "🎬┃荐片┃影视",
+      "url": "https://csp_jianpian/",
+      "api_guess": "https://csp_jianpian/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:小盒子单仓",
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 129
+    },
+    {
+      "domain": "csp_saohuo",
+      "name": "🔥┃火火┃影视",
+      "url": "https://csp_saohuo/",
+      "api_guess": "https://csp_saohuo/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 130
+    },
+    {
+      "domain": "csp_gz360",
+      "name": "🍉┃瓜子┃影视",
+      "url": "https://csp_gz360/",
+      "api_guess": "https://csp_gz360/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 131
+    },
+    {
+      "domain": "csp_sp360",
+      "name": "📺┃360┃官源",
+      "url": "https://csp_sp360/",
+      "api_guess": "https://csp_sp360/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 132
+    },
+    {
+      "domain": "csp_bili",
+      "name": "🅱┃️哔哩┃合集",
+      "url": "https://csp_bili/",
+      "api_guess": "https://csp_bili/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:4K小盒子",
+        "tvbox:小盒子单仓",
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 133
+    },
+    {
+      "domain": "csp_dm84",
+      "name": "🤣┃动漫┃巴士",
+      "url": "https://csp_dm84/",
+      "api_guess": "https://csp_dm84/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:小盒子单仓",
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 134
+    },
+    {
+      "domain": "csp_firstaid",
+      "name": "🚑┃急救┃教学",
+      "url": "https://csp_firstaid/",
+      "api_guess": "https://csp_firstaid/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:小盒子单仓",
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 135
+    },
+    {
+      "domain": "csp_kugou",
+      "name": "🐾┃酷狗┃音乐",
+      "url": "https://csp_kugou/",
+      "api_guess": "https://csp_kugou/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 136
+    },
+    {
+      "domain": "csp_kanqiu",
+      "name": "⚾┃看球┃直播",
+      "url": "https://csp_kanqiu/",
+      "api_guess": "https://csp_kanqiu/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:小盒子单仓",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 137
+    },
+    {
+      "domain": "csp_guazity",
+      "name": "🏀┃瓜子┃体育",
+      "url": "https://csp_guazity/",
+      "api_guess": "https://csp_guazity/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 138
+    },
+    {
+      "domain": "csp_misou",
+      "name": "🌖┃米搜┃网盘",
+      "url": "https://csp_misou/",
+      "api_guess": "https://csp_misou/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 139
+    },
+    {
+      "domain": "csp_pansearch",
+      "name": "🏵️盘Se┃搜索",
+      "url": "https://csp_pansearch/",
+      "api_guess": "https://csp_pansearch/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:4K小盒子",
+        "tvbox:小盒子单仓",
+        "tvbox:老刘备",
+        "tvbox:肥猫"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 140
+    },
+    {
+      "domain": "csp_push",
+      "name": "QQ频道：肥猫宝贝",
+      "url": "https://csp_push/",
+      "api_guess": "https://csp_push/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:小盒子单仓",
+        "tvbox:老刘备",
+        "tvbox:肥猫",
+        "tvbox:讴歌"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 141
+    },
+    {
+      "domain": "csp_newdoubanguard",
+      "name": "🐮【更新日期:20261127】🐮",
+      "url": "https://csp_newdoubanguard/",
+      "api_guess": "https://csp_newdoubanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 142
+    },
+    {
+      "domain": "csp_panconfigguard",
+      "name": "🐮配置┃中心🐮",
+      "url": "https://csp_panconfigguard/",
+      "api_guess": "https://csp_panconfigguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 143
+    },
+    {
+      "domain": "csp_mypanguard",
+      "name": "🐮我的┃网盘🐮",
+      "url": "https://csp_mypanguard/",
+      "api_guess": "https://csp_mypanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 144
+    },
+    {
+      "domain": "csp_ainewhuajuanguard",
+      "name": "💓花卷┃4K💓‍",
+      "url": "https://csp_ainewhuajuanguard/",
+      "api_guess": "https://csp_ainewhuajuanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 145
+    },
+    {
+      "domain": "csp_ainewwoggguard",
+      "name": "💓‍玩偶┃4K💓‍",
+      "url": "https://csp_ainewwoggguard/",
+      "api_guess": "https://csp_ainewwoggguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 146
+    },
+    {
+      "domain": "csp_ainewguanyingguard",
+      "name": "💓‍观影┃4K💓‍",
+      "url": "https://csp_ainewguanyingguard/",
+      "api_guess": "https://csp_ainewguanyingguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 147
+    },
+    {
+      "domain": "csp_aiqwmkvguard",
+      "name": "💓‍七味┃4K💓‍",
+      "url": "https://csp_aiqwmkvguard/",
+      "api_guess": "https://csp_aiqwmkvguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 148
+    },
+    {
+      "domain": "csp_ainewpiankuguard",
+      "name": "💓盘库┃4K💓",
+      "url": "https://csp_ainewpiankuguard/",
+      "api_guess": "https://csp_ainewpiankuguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 149
+    },
+    {
+      "domain": "csp_ainewhubanguard",
+      "name": "💓虎斑┃4K💓",
+      "url": "https://csp_ainewhubanguard/",
+      "api_guess": "https://csp_ainewhubanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 150
+    },
+    {
+      "domain": "csp_ainewmuouguard",
+      "name": "💓木偶┃4K💓",
+      "url": "https://csp_ainewmuouguard/",
+      "api_guess": "https://csp_ainewmuouguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 151
+    },
+    {
+      "domain": "csp_ainewduoduoguard",
+      "name": "💓多多┃4K💓",
+      "url": "https://csp_ainewduoduoguard/",
+      "api_guess": "https://csp_ainewduoduoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 152
+    },
+    {
+      "domain": "csp_ainewkuaiyingguard",
+      "name": "💓快影┃4K💓",
+      "url": "https://csp_ainewkuaiyingguard/",
+      "api_guess": "https://csp_ainewkuaiyingguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 153
+    },
+    {
+      "domain": "csp_ainewlabiguard",
+      "name": "💓蜡笔┃4K💓",
+      "url": "https://csp_ainewlabiguard/",
+      "api_guess": "https://csp_ainewlabiguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 154
+    },
+    {
+      "domain": "csp_ainewjutouguard",
+      "name": "💓剧透┃4K💓",
+      "url": "https://csp_ainewjutouguard/",
+      "api_guess": "https://csp_ainewjutouguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 155
+    },
+    {
+      "domain": "csp_ainewlibvioguard",
+      "name": "💓立播┃4K💓",
+      "url": "https://csp_ainewlibvioguard/",
+      "api_guess": "https://csp_ainewlibvioguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 156
+    },
+    {
+      "domain": "csp_ainewzhinan4kguard",
+      "name": "💓‍原盘┃4K💓‍",
+      "url": "https://csp_ainewzhinan4kguard/",
+      "api_guess": "https://csp_ainewzhinan4kguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 157
+    },
+    {
+      "domain": "csp_ainewwoniu4kguard",
+      "name": "💓‍蜗牛┃4K💓‍",
+      "url": "https://csp_ainewwoniu4kguard/",
+      "api_guess": "https://csp_ainewwoniu4kguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 158
+    },
+    {
+      "domain": "csp_aipan1meguard",
+      "name": "💓盘迷┃4K💓",
+      "url": "https://csp_aipan1meguard/",
+      "api_guess": "https://csp_aipan1meguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 159
+    },
+    {
+      "domain": "csp_ainewyidong4kguard",
+      "name": "💓逸动┃4K💓",
+      "url": "https://csp_ainewyidong4kguard/",
+      "api_guess": "https://csp_ainewyidong4kguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 160
+    },
+    {
+      "domain": "csp_wexaihanxiaoquanguard",
+      "name": "💥韩剧┃秒播💥",
+      "url": "https://csp_wexaihanxiaoquanguard/",
+      "api_guess": "https://csp_wexaihanxiaoquanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 161
+    },
+    {
+      "domain": "csp_wexaiguaziguard",
+      "name": "💥瓜子┃秒播💥",
+      "url": "https://csp_wexaiguaziguard/",
+      "api_guess": "https://csp_wexaiguaziguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 162
+    },
+    {
+      "domain": "csp_wexaidubokuguard",
+      "name": "💥独播┃秒播💥",
+      "url": "https://csp_wexaidubokuguard/",
+      "api_guess": "https://csp_wexaidubokuguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 163
+    },
+    {
+      "domain": "csp_wexaiyueyueguard",
+      "name": "💥闪电┃秒播💥",
+      "url": "https://csp_wexaiyueyueguard/",
+      "api_guess": "https://csp_wexaiyueyueguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 164
+    },
+    {
+      "domain": "csp_wexaiwencaiguard",
+      "name": "💥文才┃秒播💥",
+      "url": "https://csp_wexaiwencaiguard/",
+      "api_guess": "https://csp_wexaiwencaiguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 165
+    },
+    {
+      "domain": "csp_wexfengye4kguard",
+      "name": "💥小枫┃秒播💥",
+      "url": "https://csp_wexfengye4kguard/",
+      "api_guess": "https://csp_wexfengye4kguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 166
+    },
+    {
+      "domain": "csp_wexaijianpianguard",
+      "name": "💥贱片┃秒播💥",
+      "url": "https://csp_wexaijianpianguard/",
+      "api_guess": "https://csp_wexaijianpianguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 167
+    },
+    {
+      "domain": "csp_wexaijuxiafanguard",
+      "name": "💥下饭┃秒播💥",
+      "url": "https://csp_wexaijuxiafanguard/",
+      "api_guess": "https://csp_wexaijuxiafanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 168
+    },
+    {
+      "domain": "csp_wexappv7guard",
+      "name": "💥师兄┃秒播💥",
+      "url": "https://csp_wexappv7guard/",
+      "api_guess": "https://csp_wexappv7guard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 169
+    },
+    {
+      "domain": "csp_wexaiyiysguard",
+      "name": "💥伊影┃秒播💥",
+      "url": "https://csp_wexaiyiysguard/",
+      "api_guess": "https://csp_wexaiyiysguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 170
+    },
+    {
+      "domain": "csp_wexaireboguard",
+      "name": "💥热播┃秒播💥",
+      "url": "https://csp_wexaireboguard/",
+      "api_guess": "https://csp_wexaireboguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 171
+    },
+    {
+      "domain": "csp_wexaiboboguard",
+      "name": "🎇伯伯┃秒播🎇",
+      "url": "https://csp_wexaiboboguard/",
+      "api_guess": "https://csp_wexaiboboguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 172
+    },
+    {
+      "domain": "csp_wexaiikanbotguard",
+      "name": "🎇爱看┃采集🎇",
+      "url": "https://csp_wexaiikanbotguard/",
+      "api_guess": "https://csp_wexaiikanbotguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 173
+    },
+    {
+      "domain": "csp_liveaihuyaguard",
+      "name": "🐯‍虎牙┃直播🐯‍",
+      "url": "https://csp_liveaihuyaguard/",
+      "api_guess": "https://csp_liveaihuyaguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 174
+    },
+    {
+      "domain": "csp_liveaidouyuguard",
+      "name": "🐳斗鱼┃直播🐳",
+      "url": "https://csp_liveaidouyuguard/",
+      "api_guess": "https://csp_liveaidouyuguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 175
+    },
+    {
+      "domain": "csp_liveaibiliguard",
+      "name": "🅱️哔哩┃直播🅱️",
+      "url": "https://csp_liveaibiliguard/",
+      "api_guess": "https://csp_liveaibiliguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 176
+    },
+    {
+      "domain": "csp_manjuaihongguoguard",
+      "name": "🍉漫短┃小红🍉",
+      "url": "https://csp_manjuaihongguoguard/",
+      "api_guess": "https://csp_manjuaihongguoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 177
+    },
+    {
+      "domain": "csp_manjuaihuolongguard",
+      "name": "🍉漫剧┃小龙🍉",
+      "url": "https://csp_manjuaihuolongguard/",
+      "api_guess": "https://csp_manjuaihuolongguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 178
+    },
+    {
+      "domain": "csp_manjuaiqimaoguard",
+      "name": "🍉漫剧┃小猫🍉",
+      "url": "https://csp_manjuaiqimaoguard/",
+      "api_guess": "https://csp_manjuaiqimaoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 179
+    },
+    {
+      "domain": "csp_manjuaixifanguard",
+      "name": "🍉漫短┃小喜🍉",
+      "url": "https://csp_manjuaixifanguard/",
+      "api_guess": "https://csp_manjuaixifanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 180
+    },
+    {
+      "domain": "csp_manjuaihemaguard",
+      "name": "🍉漫短┃小马🍉",
+      "url": "https://csp_manjuaihemaguard/",
+      "api_guess": "https://csp_manjuaihemaguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 181
+    },
+    {
+      "domain": "csp_duanjuaihaokanguard",
+      "name": "🍉短剧┃好看🍉",
+      "url": "https://csp_duanjuaihaokanguard/",
+      "api_guess": "https://csp_duanjuaihaokanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 182
+    },
+    {
+      "domain": "csp_duanjuaiqimiaoguard",
+      "name": "🍉短剧┃小猫🍉",
+      "url": "https://csp_duanjuaiqimiaoguard/",
+      "api_guess": "https://csp_duanjuaiqimiaoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 183
+    },
+    {
+      "domain": "csp_duanjuaixingyaguard",
+      "name": "🍉短剧┃星星🍉",
+      "url": "https://csp_duanjuaixingyaguard/",
+      "api_guess": "https://csp_duanjuaixingyaguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 184
+    },
+    {
+      "domain": "csp_duanjuaiweiguanguard",
+      "name": "🍉短剧┃小薇🍉",
+      "url": "https://csp_duanjuaiweiguanguard/",
+      "api_guess": "https://csp_duanjuaiweiguanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 185
+    },
+    {
+      "domain": "csp_animeaigongheguoguard",
+      "name": "🤡共和┃动漫🤡",
+      "url": "https://csp_animeaigongheguoguard/",
+      "api_guess": "https://csp_animeaigongheguoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 186
+    },
+    {
+      "domain": "csp_animexifanguard",
+      "name": "🤡稀饭┃动漫🤡",
+      "url": "https://csp_animexifanguard/",
+      "api_guess": "https://csp_animexifanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 187
+    },
+    {
+      "domain": "csp_animeciyuanchengguard",
+      "name": "🤡次元┃动漫🤡",
+      "url": "https://csp_animeciyuanchengguard/",
+      "api_guess": "https://csp_animeciyuanchengguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 188
+    },
+    {
+      "domain": "csp_animeaimoduguard",
+      "name": "🤡魔都┃动漫🤡",
+      "url": "https://csp_animeaimoduguard/",
+      "api_guess": "https://csp_animeaimoduguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 189
+    },
+    {
+      "domain": "csp_bookhongguoguard",
+      "name": "🎃‍小红┃听书🎃",
+      "url": "https://csp_bookhongguoguard/",
+      "api_guess": "https://csp_bookhongguoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 190
+    },
+    {
+      "domain": "csp_bookhemaguard",
+      "name": "🎃‍小马┃听书🎃",
+      "url": "https://csp_bookhemaguard/",
+      "api_guess": "https://csp_bookhemaguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 191
+    },
+    {
+      "domain": "csp_bookaiyuetingguard",
+      "name": "🎃‍悦庭┃听书🎃",
+      "url": "https://csp_bookaiyuetingguard/",
+      "api_guess": "https://csp_bookaiyuetingguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 192
+    },
+    {
+      "domain": "csp_bookai23tingshuguard",
+      "name": "🎃‍爱上┃听书🎃",
+      "url": "https://csp_bookai23tingshuguard/",
+      "api_guess": "https://csp_bookai23tingshuguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 193
+    },
+    {
+      "domain": "csp_childrenaibaobaoguard",
+      "name": "👼宝宝┃儿歌👼",
+      "url": "https://csp_childrenaibaobaoguard/",
+      "api_guess": "https://csp_childrenaibaobaoguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 194
+    },
+    {
+      "domain": "csp_childrenaibeiwaguard",
+      "name": "👼贝贝┃儿歌👼",
+      "url": "https://csp_childrenaibeiwaguard/",
+      "api_guess": "https://csp_childrenaibeiwaguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 195
+    },
+    {
+      "domain": "csp_childrenaitutuguard",
+      "name": "👼兔兔┃儿歌👼",
+      "url": "https://csp_childrenaitutuguard/",
+      "api_guess": "https://csp_childrenaitutuguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 196
+    },
+    {
+      "domain": "csp_musicaitangdouguard",
+      "name": "💃跳舞┃教学💃",
+      "url": "https://csp_musicaitangdouguard/",
+      "api_guess": "https://csp_musicaitangdouguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 197
+    },
+    {
+      "domain": "csp_musicailiyuanguard",
+      "name": "🎎戏曲┃秒播🎎",
+      "url": "https://csp_musicailiyuanguard/",
+      "api_guess": "https://csp_musicailiyuanguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 198
+    },
+    {
+      "domain": "csp_musicaiqingtingguard",
+      "name": "🎼蜻蜓┃电台🎼",
+      "url": "https://csp_musicaiqingtingguard/",
+      "api_guess": "https://csp_musicaiqingtingguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 199
+    },
+    {
+      "domain": "csp_musicaiiktvguard",
+      "name": "🎼KTV┃音乐🎼",
+      "url": "https://csp_musicaiiktvguard/",
+      "api_guess": "https://csp_musicaiiktvguard/api.php/provide/vod/",
+      "api_from_source": false,
+      "v0_scores": {
+        "reachable": 0.5,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 0,
+        "zy_resource_count": 0,
+        "zy_today_updates": 0
+      },
+      "tags": [
+        "tvbox:王二小"
+      ],
+      "source_meta": {},
+      "last_checked": null,
+      "rank": 200
+    }
+  ]
+}
