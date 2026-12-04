@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:06:13Z",
+  "generated_at": "2026-12-04T05:16:31Z",
   "method": "v2_aggregate",
   "stats": {
     "ranked": 55
@@ -44,124 +44,140 @@
         "final_api_host": "lovedan.net",
         "detail_status": 200,
         "fresh_status": 200,
-        "total": 191739,
+        "total": 191740,
         "fresh_24h": 20,
         "fresh_mode": "vod_time",
-        "type_count": 8,
+        "type_count": 7,
         "sample_size": 20,
-        "recent_ratio": 1.0,
+        "recent_ratio": 0.95,
         "has_play_url": true
       },
       "scores": {
         "freshness": 1.0,
-        "coverage": 0.9858,
-        "quality": 0.785,
+        "coverage": 0.9708,
+        "quality": 0.8,
         "reachability": 1.0,
         "usability": 0.45
       },
       "_detail_rows": [
         {
-          "vod_id": 215016,
-          "vod_name": "偶然回来的一天",
+          "vod_id": 206186,
+          "vod_name": "妈妈发疯了",
           "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
+          "type_name": "日韩剧",
+          "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 214957,
-          "vod_name": "傲慢与偏见2026",
+          "vod_id": 214974,
+          "vod_name": "此刻的生活",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 9,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 214960,
+          "vod_name": "疯了！我女友是女性主义者",
+          "vod_year": "2026",
+          "type_name": "剧情片",
+          "lines": 6,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 214959,
+          "vod_name": "枕边秘密",
+          "vod_year": "2026",
+          "type_name": "剧情片",
+          "lines": 3,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 214406,
+          "vod_name": "古乐风华录",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 9,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 213963,
+          "vod_name": "子不雨双姝奇探第七季",
+          "vod_year": "2026",
+          "type_name": "欧美剧",
+          "lines": 4,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 212878,
+          "vod_name": "多喜一家人",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 9,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 209693,
+          "vod_name": "分手代理",
+          "vod_year": "2026",
+          "type_name": "海外剧",
+          "lines": 9,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 207670,
+          "vod_name": "你却爱着一个他",
+          "vod_year": "2026",
+          "type_name": "海外剧",
+          "lines": 9,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 207663,
+          "vod_name": "小学风云第六季",
           "vod_year": "2026",
           "type_name": "欧美剧",
           "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 214804,
-          "vod_name": "谜局鉴宝",
+          "vod_id": 206749,
+          "vod_name": "私家侦探：西海岸",
           "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 9,
+          "type_name": "欧美剧",
+          "lines": 8,
           "has_m3u8": true
         },
         {
-          "vod_id": 214581,
-          "vod_name": "雅姝的小镇生活",
-          "vod_year": "2025",
-          "type_name": "国产剧",
-          "lines": 5,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 213871,
-          "vod_name": "庶女2026",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 3,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 213214,
-          "vod_name": "繁华落尽第二季",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 5,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 212979,
-          "vod_name": "凤起微月",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 9,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 212276,
-          "vod_name": "老板的露骨取向",
+          "vod_id": 206683,
+          "vod_name": "花朵盛开",
           "vod_year": "2026",
           "type_name": "日韩剧",
           "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 211442,
-          "vod_name": "步步惊心泰国版",
+          "vod_id": 206655,
+          "vod_name": "实习医生风云第十一季",
           "vod_year": "2026",
-          "type_name": "海外剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 125291,
-          "vod_name": "朝九晚六",
-          "vod_year": "2024",
-          "type_name": "短剧",
+          "type_name": "欧美剧",
           "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 211688,
-          "vod_name": "奥卡菲娜：意想不到的厨师",
-          "vod_year": "2026",
-          "type_name": "欧美综艺",
-          "lines": 6,
+          "vod_id": 71370,
+          "vod_name": "爱之火",
+          "vod_year": "1990",
+          "type_name": "三级伦理",
+          "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 215012,
-          "vod_name": "自然公开课 第二季",
+          "vod_id": 214994,
+          "vod_name": "危险看护",
           "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 4,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 214998,
-          "vod_name": "神的测验 日版",
-          "vod_year": "2026",
-          "type_name": "日韩剧",
-          "lines": 4,
+          "type_name": "欧美剧",
+          "lines": 5,
           "has_m3u8": true
         },
         {
@@ -173,55 +189,39 @@
           "has_m3u8": true
         },
         {
-          "vod_id": 208409,
-          "vod_name": "说谎的我们",
+          "vod_id": 214644,
+          "vod_name": "她似巫山",
           "vod_year": "2026",
-          "type_name": "日韩剧",
-          "lines": 8,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 207687,
-          "vod_name": "工地恋歌",
-          "vod_year": "2026",
-          "type_name": "日韩剧",
+          "type_name": "短剧",
           "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 206668,
-          "vod_name": "女友的妹妹～充满诱惑的三角关系～",
+          "vod_id": 214636,
+          "vod_name": "第五名发家",
           "vod_year": "2026",
-          "type_name": "日韩剧",
-          "lines": 7,
+          "type_name": "国产剧",
+          "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 205414,
-          "vod_name": "国宝寻音",
+          "vod_id": 214163,
+          "vod_name": "反诈对决",
           "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 6,
+          "type_name": "短剧",
+          "lines": 9,
           "has_m3u8": true
         },
         {
-          "vod_id": 197979,
-          "vod_name": "大千小镇",
+          "vod_id": 214062,
+          "vod_name": "笑探太平镇",
           "vod_year": "2026",
-          "type_name": "国产动漫",
-          "lines": 7,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 164819,
-          "vod_name": "启运丹田：开局签到至尊丹田",
-          "vod_year": "2025",
-          "type_name": "国产动漫",
-          "lines": 8,
+          "type_name": "国产剧",
+          "lines": 9,
           "has_m3u8": true
         }
       ],
-      "final_score": 0.971
+      "final_score": 0.972
     },
     {
       "domain": "ddmf.net",
@@ -452,224 +452,6 @@
       "final_score": 0.962
     },
     {
-      "domain": "mtzy5.com",
-      "name": "茅台资源站",
-      "url": "https://mtzy5.com",
-      "api_guess": "https://mtzy5.com/api.php/provide/vod/",
-      "api_from_source": true,
-      "v0_scores": {
-        "reachable": 1.0,
-        "awesome_rating": 0.0,
-        "speed_rank": 9999,
-        "zy_rating": 4.3,
-        "zy_resource_count": 141529,
-        "zy_today_updates": 20
-      },
-      "tags": [
-        "ziyuanzhan"
-      ],
-      "source_meta": {
-        "ziyuanzhan": {
-          "status": "ok",
-          "health": {
-            "url": "https://mtzy5.com",
-            "status_code": 200,
-            "response_time_ms": 3110.08,
-            "is_alive": true,
-            "error": null
-          },
-          "source_url": "https://www.ziyuanzu.com/source/maotaiziyuanzhan",
-          "description": "茅台资源采集站，稳定更新"
-        }
-      },
-      "last_checked": null,
-      "rank": 3,
-      "probe": {
-        "type": "maccms",
-        "api": "https://mtzy5.com/api.php/provide/vod/",
-        "final_api_host": "mtzy5.com",
-        "detail_status": 200,
-        "fresh_status": 200,
-        "total": 154077,
-        "fresh_24h": 20,
-        "fresh_mode": "vod_time",
-        "type_count": 6,
-        "sample_size": 20,
-        "recent_ratio": 1.0,
-        "has_play_url": true
-      },
-      "scores": {
-        "freshness": 1.0,
-        "coverage": 0.9789,
-        "quality": 0.7,
-        "reachability": 1.0,
-        "usability": 0.45
-      },
-      "_detail_rows": [
-        {
-          "vod_id": 101152,
-          "vod_name": "全民御兽：开局山海经，我横扫全球 动态漫画",
-          "vod_year": "2025",
-          "type_name": "国产动漫",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 509,
-          "vod_name": "高武：登陆未来一万年 动态漫画",
-          "vod_year": "2024",
-          "type_name": "国产动漫",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 132571,
-          "vod_name": "猎魔女团之星光征程",
-          "vod_year": "2026",
-          "type_name": "国产动漫",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 134696,
-          "vod_name": "苍绝剑尊",
-          "vod_year": "2026",
-          "type_name": "国产动漫",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 88943,
-          "vod_name": "全民诡异：开局掌握零元购 动态漫画",
-          "vod_year": "2025",
-          "type_name": "国产动漫",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157185,
-          "vod_name": "反诈对决",
-          "vod_year": "2026",
-          "type_name": "剧情片",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157009,
-          "vod_name": "黑境",
-          "vod_year": "2026",
-          "type_name": "剧情片",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157097,
-          "vod_name": "风生水起",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157422,
-          "vod_name": "她似巫山.2026",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157645,
-          "vod_name": "诸神黄昏",
-          "vod_year": "2026",
-          "type_name": "AI短剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 154483,
-          "vod_name": "高危禁药 我却越喝越强",
-          "vod_year": "2026",
-          "type_name": "国产动漫",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157644,
-          "vod_name": "玄幻：开局瞎子，从拉二胡开始第七季",
-          "vod_year": "2026",
-          "type_name": "古装仙侠",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157643,
-          "vod_name": "爱之火",
-          "vod_year": "2026",
-          "type_name": "剧情片",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157642,
-          "vod_name": "我可摘星辰第七季",
-          "vod_year": "2026",
-          "type_name": "古装仙侠",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157311,
-          "vod_name": "笑探太平镇",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157542,
-          "vod_name": "谜局鉴宝",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157641,
-          "vod_name": "太子悔婚娶堂妹，我携千亿嫁摄政王",
-          "vod_year": "2026",
-          "type_name": "古装仙侠",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157391,
-          "vod_name": "雅姝的小镇生活",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157423,
-          "vod_name": "第五名发家.2026",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 2,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 157345,
-          "vod_name": "从邪恶中拯救我",
-          "vod_year": "2026",
-          "type_name": "动作片",
-          "lines": 2,
-          "has_m3u8": true
-        }
-      ],
-      "final_score": 0.9378
-    },
-    {
       "domain": "subocj.com",
       "name": "速播资源站",
       "url": "https://subocj.com",
@@ -701,7 +483,7 @@
         }
       },
       "last_checked": null,
-      "rank": 4,
+      "rank": 3,
       "probe": {
         "type": "maccms",
         "api": "https://subocj.com/api.php/provide/vod/",
@@ -919,7 +701,7 @@
         }
       },
       "last_checked": null,
-      "rank": 5,
+      "rank": 4,
       "probe": {
         "type": "maccms",
         "api": "https://huyazy.net/api.php/provide/vod/",
@@ -1137,7 +919,7 @@
         }
       },
       "last_checked": null,
-      "rank": 6,
+      "rank": 5,
       "probe": {
         "type": "maccms",
         "api": "https://haohuazy.com/api.php/provide/vod/",
@@ -1355,7 +1137,7 @@
         }
       },
       "last_checked": null,
-      "rank": 7,
+      "rank": 6,
       "probe": {
         "type": "maccms",
         "api": "https://api.guangsuapi.com/api.php/provide/vod/",
@@ -1573,7 +1355,7 @@
         }
       },
       "last_checked": null,
-      "rank": 8,
+      "rank": 7,
       "probe": {
         "type": "maccms",
         "api": "https://jszyapi.com/api.php/provide/vod/",
@@ -1791,7 +1573,7 @@
         }
       },
       "last_checked": null,
-      "rank": 9,
+      "rank": 8,
       "probe": {
         "type": "maccms",
         "api": "https://ffzy5.tv/api.php/provide/vod/",
@@ -2009,7 +1791,7 @@
         }
       },
       "last_checked": null,
-      "rank": 10,
+      "rank": 9,
       "probe": {
         "type": "maccms",
         "api": "https://jyzyapi.com/provide/vod/",
@@ -2227,7 +2009,7 @@
         }
       },
       "last_checked": null,
-      "rank": 11,
+      "rank": 10,
       "probe": {
         "type": "maccms",
         "api": "http://hongniuzy2.com/api.php/provide/vod/",
@@ -2445,7 +2227,7 @@
         }
       },
       "last_checked": null,
-      "rank": 12,
+      "rank": 11,
       "probe": {
         "type": "maccms",
         "api": "https://apiyutu.com/api.php/provide/vod/",
@@ -2663,7 +2445,7 @@
         }
       },
       "last_checked": null,
-      "rank": 13,
+      "rank": 12,
       "probe": {
         "type": "maccms",
         "api": "https://apilsbzy1.com/api.php/provide/vod/",
@@ -2881,7 +2663,7 @@
         }
       },
       "last_checked": null,
-      "rank": 14,
+      "rank": 13,
       "probe": {
         "type": "maccms",
         "api": "https://aosikazy.com/api.php/provide/vod/",
@@ -3099,7 +2881,7 @@
         }
       },
       "last_checked": null,
-      "rank": 15,
+      "rank": 14,
       "probe": {
         "type": "maccms",
         "api": "https://155api.com/api.php/provide/vod",
@@ -3317,7 +3099,7 @@
         }
       },
       "last_checked": null,
-      "rank": 16,
+      "rank": 15,
       "probe": {
         "type": "maccms",
         "api": "https://naixxzy.com/api.php/provide/vod/",
@@ -3502,6 +3284,224 @@
         }
       ],
       "final_score": 0.899
+    },
+    {
+      "domain": "mtzy5.com",
+      "name": "茅台资源站",
+      "url": "https://mtzy5.com",
+      "api_guess": "https://mtzy5.com/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 141529,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://mtzy5.com",
+            "status_code": 200,
+            "response_time_ms": 3110.08,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/maotaiziyuanzhan",
+          "description": "茅台资源采集站，稳定更新"
+        }
+      },
+      "last_checked": null,
+      "rank": 16,
+      "probe": {
+        "type": "maccms",
+        "api": "https://mtzy5.com/api.php/provide/vod/",
+        "final_api_host": "mtzy5.com",
+        "detail_status": 200,
+        "fresh_status": 200,
+        "total": 154078,
+        "fresh_24h": 20,
+        "fresh_mode": "vod_time",
+        "type_count": 3,
+        "sample_size": 20,
+        "recent_ratio": 0.95,
+        "has_play_url": true
+      },
+      "scores": {
+        "freshness": 1.0,
+        "coverage": 0.8439,
+        "quality": 0.7,
+        "reachability": 1.0,
+        "usability": 0.45
+      },
+      "_detail_rows": [
+        {
+          "vod_id": 155866,
+          "vod_name": "芒果妙喵儿歌.2026",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 151371,
+          "vod_name": "咕噜比萌趣日常",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 157096,
+          "vod_name": "小小火箭队",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 156611,
+          "vod_name": "星梦契约之华丽变身",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 157646,
+          "vod_name": "猪猪侠之竞速小英雄11",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 156357,
+          "vod_name": "菲朵的奇幻冒险",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 155874,
+          "vod_name": "猫猫狗狗爱美食",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 153873,
+          "vod_name": "我的同学是诸葛双双 第四季",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 496,
+          "vod_name": "灵武大陆",
+          "vod_year": "2024",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 107811,
+          "vod_name": "启运丹田：开局签到至尊丹田",
+          "vod_year": "2025",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 8901,
+          "vod_name": "大主宰年番",
+          "vod_year": "2022",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 140230,
+          "vod_name": "大千小镇",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 101152,
+          "vod_name": "全民御兽：开局山海经，我横扫全球 动态漫画",
+          "vod_year": "2025",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 509,
+          "vod_name": "高武：登陆未来一万年 动态漫画",
+          "vod_year": "2024",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 132571,
+          "vod_name": "猎魔女团之星光征程",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 134696,
+          "vod_name": "苍绝剑尊",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 88943,
+          "vod_name": "全民诡异：开局掌握零元购 动态漫画",
+          "vod_year": "2025",
+          "type_name": "国产动漫",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 157185,
+          "vod_name": "反诈对决",
+          "vod_year": "2026",
+          "type_name": "剧情片",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 157009,
+          "vod_name": "黑境",
+          "vod_year": "2026",
+          "type_name": "剧情片",
+          "lines": 2,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 157097,
+          "vod_name": "风生水起",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 2,
+          "has_m3u8": true
+        }
+      ],
+      "final_score": 0.8989
     },
     {
       "domain": "jkunzyapi.com",
@@ -5068,10 +5068,10 @@
         "final_api_host": "bfzyapi.com",
         "detail_status": 200,
         "fresh_status": 200,
-        "total": 174181,
+        "total": 174182,
         "fresh_24h": 20,
         "fresh_mode": "vod_time",
-        "type_count": 8,
+        "type_count": 9,
         "sample_size": 20,
         "recent_ratio": 0.8,
         "has_play_url": true
@@ -5084,6 +5084,22 @@
         "usability": 0.45
       },
       "_detail_rows": [
+        {
+          "vod_id": 168187,
+          "vod_name": "波光和煦，夫妻良辰 第二季",
+          "vod_year": "2026",
+          "type_name": "日本剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 175382,
+          "vod_name": "画廊主",
+          "vod_year": "2026",
+          "type_name": "喜剧片",
+          "lines": 1,
+          "has_m3u8": true
+        },
         {
           "vod_id": 174665,
           "vod_name": "钢铁女人团3",
@@ -5225,22 +5241,6 @@
           "vod_name": "雅姝的小镇生活",
           "vod_year": "2025",
           "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 173756,
-          "vod_name": "声生不息·天涯共此时",
-          "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 168975,
-          "vod_name": "超正的我们",
-          "vod_year": "2026",
-          "type_name": "大陆综艺",
           "lines": 1,
           "has_m3u8": true
         }
@@ -6120,18 +6120,18 @@
       "final_score": 0.8754
     },
     {
-      "domain": "api.wujinapi.me",
-      "name": "无尽资源站",
-      "url": "https://api.wujinapi.me",
-      "api_guess": "https://api.wujinapi.me/api.php/provide/vod/",
+      "domain": "api.apibdzy.com",
+      "name": "百度云资源站",
+      "url": "https://api.apibdzy.com",
+      "api_guess": "https://api.apibdzy.com/api.php/provide/vod",
       "api_from_source": true,
       "v0_scores": {
         "reachable": 1.0,
         "awesome_rating": 0.0,
-        "speed_rank": 5,
-        "zy_rating": 4.5,
-        "zy_resource_count": 118487,
-        "zy_today_updates": 20
+        "speed_rank": 9999,
+        "zy_rating": 4.3,
+        "zy_resource_count": 48126,
+        "zy_today_updates": 3
       },
       "tags": [
         "ziyuanzhan"
@@ -6140,202 +6140,202 @@
         "ziyuanzhan": {
           "status": "ok",
           "health": {
-            "url": "https://api.wujinapi.me",
-            "status_code": 403,
-            "response_time_ms": 125.77,
+            "url": "https://api.apibdzy.com",
+            "status_code": 200,
+            "response_time_ms": 429.18,
             "is_alive": true,
-            "error": "HTTP 403 (在线但受限)"
+            "error": null
           },
-          "source_url": "https://www.ziyuanzu.com/source/wujinziyuanzhan",
-          "description": "无尽资源采集站，资源丰富稳定"
+          "source_url": "https://www.ziyuanzu.com/source/baiduyunziyuanzhan",
+          "description": "百度云资源采集站，资源丰富稳定"
         }
       },
       "last_checked": null,
       "rank": 29,
       "probe": {
         "type": "maccms",
-        "api": "https://api.wujinapi.me/api.php/provide/vod/",
-        "final_api_host": "api.wujinapi.me",
+        "api": "https://api.apibdzy.com/api.php/provide/vod",
+        "final_api_host": "api.apibdzy.com",
         "detail_status": 200,
         "fresh_status": 200,
-        "total": 126574,
+        "total": 49928,
         "fresh_24h": 20,
         "fresh_mode": "vod_time",
-        "type_count": 4,
+        "type_count": 8,
         "sample_size": 20,
-        "recent_ratio": 0.9,
+        "recent_ratio": 0.8,
         "has_play_url": true
       },
       "scores": {
         "freshness": 1.0,
-        "coverage": 0.8826,
+        "coverage": 0.8831,
         "quality": 0.6,
         "reachability": 1.0,
         "usability": 0.45
       },
       "_detail_rows": [
         {
-          "vod_id": 177160,
-          "vod_name": "婚途折返时，我另赴良缘",
-          "vod_year": "2026",
-          "type_name": "漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177159,
-          "vod_name": "婚礼被弃，我当场嫁给了千亿大佬",
-          "vod_year": "2026",
-          "type_name": "漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 176576,
-          "vod_name": "风生水起",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 175899,
-          "vod_name": "声生不息·天涯共此时",
+          "vod_id": 51230,
+          "vod_name": "国宝寻音",
           "vod_year": "2026",
           "type_name": "大陆综艺",
           "lines": 1,
           "has_m3u8": true
         },
         {
-          "vod_id": 106963,
-          "vod_name": "你好星期六",
+          "vod_id": 52637,
+          "vod_name": "神的测验 日版",
+          "vod_year": "2026",
+          "type_name": "日剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52636,
+          "vod_name": "自然公开课 第二季",
+          "vod_year": "2026",
+          "type_name": "大陆综艺",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52119,
+          "vod_name": "女友的妹妹～充满诱惑的三角关系～",
+          "vod_year": "2026",
+          "type_name": "日剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52202,
+          "vod_name": "夜曲",
+          "vod_year": "2026",
+          "type_name": "欧美剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 51576,
+          "vod_name": "工地恋歌",
+          "vod_year": "2026",
+          "type_name": "日剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52642,
+          "vod_name": "鬼裙",
+          "vod_year": "2026",
+          "type_name": "恐怖片",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52390,
+          "vod_name": "设得兰谜案第十一季",
+          "vod_year": "2026",
+          "type_name": "欧美剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52386,
+          "vod_name": "12 12 12",
+          "vod_year": "2026",
+          "type_name": "欧美剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52641,
+          "vod_name": "危险看护",
+          "vod_year": "2026",
+          "type_name": "欧美剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 2837,
+          "vod_name": "人气美食",
+          "vod_year": "2007",
+          "type_name": "大陆综艺",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 1019,
+          "vod_name": "金牌调解",
+          "vod_year": "2011",
+          "type_name": "大陆综艺",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 50827,
+          "vod_name": "雪王来了",
+          "vod_year": "2026",
+          "type_name": "国产动漫",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 1625,
+          "vod_name": "欢乐集结号",
+          "vod_year": "2009",
+          "type_name": "大陆综艺",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52640,
+          "vod_name": "侦战粤语",
+          "vod_year": "2026",
+          "type_name": "动作片",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52639,
+          "vod_name": "侦战国语",
+          "vod_year": "2026",
+          "type_name": "动作片",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52365,
+          "vod_name": "炙热的告别",
+          "vod_year": "2026",
+          "type_name": "韩剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 52278,
+          "vod_name": "我竟然要一个人活下去",
+          "vod_year": "2026",
+          "type_name": "日剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 1485,
+          "vod_name": "小姐不熙娣",
           "vod_year": "2022",
-          "type_name": "大陆综艺",
+          "type_name": "港台综艺",
           "lines": 1,
           "has_m3u8": true
         },
         {
-          "vod_id": 173577,
-          "vod_name": "后会友期",
+          "vod_id": 52638,
+          "vod_name": "一人为众，众皆为凶",
           "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 169776,
-          "vod_name": "花儿与少年 第八季",
-          "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 176497,
-          "vod_name": "不为人知的故事",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177122,
-          "vod_name": "你好，我是警察",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 176982,
-          "vod_name": "第五名发家",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177154,
-          "vod_name": "偶然回来的一天",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 172523,
-          "vod_name": "人生交换",
-          "vod_year": "2026",
-          "type_name": "日本剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177039,
-          "vod_name": "我拿什么奉献给你",
-          "vod_year": "2018",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177155,
-          "vod_name": "诸神黄昏",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 176476,
-          "vod_name": "黑境",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177017,
-          "vod_name": "她似巫山",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 176702,
-          "vod_name": "反诈对决",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177015,
-          "vod_name": "谜局鉴宝",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 176676,
-          "vod_name": "笑探太平镇",
-          "vod_year": "2026",
-          "type_name": "国产剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 177153,
-          "vod_name": "考试游戏",
-          "vod_year": "2026",
-          "type_name": "国产剧",
+          "type_name": "日剧",
           "lines": 1,
           "has_m3u8": true
         }
       ],
-      "final_score": 0.8714
+      "final_score": 0.8715
     },
     {
       "domain": "api.ddapi.cc",
@@ -6556,224 +6556,6 @@
       "final_score": 0.8711
     },
     {
-      "domain": "api.apibdzy.com",
-      "name": "百度云资源站",
-      "url": "https://api.apibdzy.com",
-      "api_guess": "https://api.apibdzy.com/api.php/provide/vod",
-      "api_from_source": true,
-      "v0_scores": {
-        "reachable": 1.0,
-        "awesome_rating": 0.0,
-        "speed_rank": 9999,
-        "zy_rating": 4.3,
-        "zy_resource_count": 48126,
-        "zy_today_updates": 3
-      },
-      "tags": [
-        "ziyuanzhan"
-      ],
-      "source_meta": {
-        "ziyuanzhan": {
-          "status": "ok",
-          "health": {
-            "url": "https://api.apibdzy.com",
-            "status_code": 200,
-            "response_time_ms": 429.18,
-            "is_alive": true,
-            "error": null
-          },
-          "source_url": "https://www.ziyuanzu.com/source/baiduyunziyuanzhan",
-          "description": "百度云资源采集站，资源丰富稳定"
-        }
-      },
-      "last_checked": null,
-      "rank": 31,
-      "probe": {
-        "type": "maccms",
-        "api": "https://api.apibdzy.com/api.php/provide/vod",
-        "final_api_host": "api.apibdzy.com",
-        "detail_status": 200,
-        "fresh_status": 200,
-        "total": 49927,
-        "fresh_24h": 20,
-        "fresh_mode": "vod_time",
-        "type_count": 10,
-        "sample_size": 20,
-        "recent_ratio": 0.75,
-        "has_play_url": true
-      },
-      "scores": {
-        "freshness": 1.0,
-        "coverage": 0.8681,
-        "quality": 0.6,
-        "reachability": 1.0,
-        "usability": 0.45
-      },
-      "_detail_rows": [
-        {
-          "vod_id": 52641,
-          "vod_name": "危险看护",
-          "vod_year": "2026",
-          "type_name": "欧美剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52637,
-          "vod_name": "神的测验 日版",
-          "vod_year": "2026",
-          "type_name": "日剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 2837,
-          "vod_name": "人气美食",
-          "vod_year": "2007",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 1019,
-          "vod_name": "金牌调解",
-          "vod_year": "2011",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 50827,
-          "vod_name": "雪王来了",
-          "vod_year": "2026",
-          "type_name": "国产动漫",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 1625,
-          "vod_name": "欢乐集结号",
-          "vod_year": "2009",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52640,
-          "vod_name": "侦战粤语",
-          "vod_year": "2026",
-          "type_name": "动作片",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52639,
-          "vod_name": "侦战国语",
-          "vod_year": "2026",
-          "type_name": "动作片",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52365,
-          "vod_name": "炙热的告别",
-          "vod_year": "2026",
-          "type_name": "韩剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52278,
-          "vod_name": "我竟然要一个人活下去",
-          "vod_year": "2026",
-          "type_name": "日剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 1485,
-          "vod_name": "小姐不熙娣",
-          "vod_year": "2022",
-          "type_name": "港台综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52638,
-          "vod_name": "一人为众，众皆为凶",
-          "vod_year": "2026",
-          "type_name": "日剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 50644,
-          "vod_name": "缔灵爱水心缠",
-          "vod_year": "2026",
-          "type_name": "国产动漫",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 51230,
-          "vod_name": "国宝寻音",
-          "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52125,
-          "vod_name": "保卫国土",
-          "vod_year": "2026",
-          "type_name": "泰剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52294,
-          "vod_name": "奥卡菲娜：意想不到的厨师",
-          "vod_year": "2026",
-          "type_name": "欧美综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 52636,
-          "vod_name": "自然公开课 第二季",
-          "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 51391,
-          "vod_name": "冰之城墙第二季",
-          "vod_year": "2026",
-          "type_name": "日韩动漫",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 1481,
-          "vod_name": "新老娘舅",
-          "vod_year": "2012",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 46491,
-          "vod_name": "启运丹田：开局签到至尊丹田",
-          "vod_year": "2025",
-          "type_name": "国产动漫",
-          "lines": 1,
-          "has_m3u8": true
-        }
-      ],
-      "final_score": 0.8673
-    },
-    {
       "domain": "tyyszyapi.com",
       "name": "天涯影视资源站",
       "url": "https://tyyszyapi.com",
@@ -6805,7 +6587,7 @@
         }
       },
       "last_checked": null,
-      "rank": 32,
+      "rank": 31,
       "probe": {
         "type": "maccms",
         "api": "https://tyyszyapi.com/api.php/provide/vod/",
@@ -6990,6 +6772,224 @@
         }
       ],
       "final_score": 0.867
+    },
+    {
+      "domain": "iqiyizyapi.com",
+      "name": "爱奇艺资源站",
+      "url": "https://iqiyizyapi.com",
+      "api_guess": "https://iqiyizyapi.com/api.php/provide/vod",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 9999,
+        "zy_rating": 4.4,
+        "zy_resource_count": 66369,
+        "zy_today_updates": 15
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://iqiyizyapi.com",
+            "status_code": 200,
+            "response_time_ms": 1907.92,
+            "is_alive": true,
+            "error": null
+          },
+          "source_url": "https://www.ziyuanzu.com/source/aiqiyiziyuanzhan",
+          "description": "爱奇艺资源采集站，资源丰富"
+        }
+      },
+      "last_checked": null,
+      "rank": 32,
+      "probe": {
+        "type": "maccms",
+        "api": "https://iqiyizyapi.com/api.php/provide/vod",
+        "final_api_host": "iqiyizyapi.com",
+        "detail_status": 200,
+        "fresh_status": 200,
+        "total": 71893,
+        "fresh_24h": 20,
+        "fresh_mode": "vod_time",
+        "type_count": 3,
+        "sample_size": 20,
+        "recent_ratio": 1.0,
+        "has_play_url": true
+      },
+      "scores": {
+        "freshness": 1.0,
+        "coverage": 0.8347,
+        "quality": 0.6,
+        "reachability": 1.0,
+        "usability": 0.45
+      },
+      "_detail_rows": [
+        {
+          "vod_id": 88999,
+          "vod_name": "笑探太平镇",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89329,
+          "vod_name": "偶然回来的一天",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89328,
+          "vod_name": "考试游戏",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 88938,
+          "vod_name": "风生水起",
+          "vod_year": "2026",
+          "type_name": "国产剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89327,
+          "vod_name": "百川归海",
+          "vod_year": "2026",
+          "type_name": "短剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89326,
+          "vod_name": "变假为真，从两千块开始逆袭",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89325,
+          "vod_name": "没福硬享，全家都怕我没了",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89324,
+          "vod_name": "听导师的话，不要在考研时渡劫！",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89323,
+          "vod_name": "东北小福星，骑猪回霍家成团宠",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89322,
+          "vod_name": "穿成七零弃妇，我靠神医带俩崽逆袭",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89321,
+          "vod_name": "来到末世偏偏遇上命定搭档",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89320,
+          "vod_name": "要离婚了，老黄的股票涨翻了",
+          "vod_year": "2026",
+          "type_name": "短剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89319,
+          "vod_name": "全家穿：发家致富养崽崽第一季",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89318,
+          "vod_name": "我的学区房",
+          "vod_year": "2026",
+          "type_name": "短剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89317,
+          "vod_name": "绑定购物系统后我的人生开挂了",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89316,
+          "vod_name": "小兕子：我在东北玩泥巴第二季",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89315,
+          "vod_name": "不忠的秘密",
+          "vod_year": "2026",
+          "type_name": "短剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89314,
+          "vod_name": "别躲！祁先生对你蓄谋已久",
+          "vod_year": "2026",
+          "type_name": "AI漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89313,
+          "vod_name": "大乾风云：从病秧子开始蜕变走上朝堂",
+          "vod_year": "2026",
+          "type_name": "短剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 89312,
+          "vod_name": "让你送快递，你摘下冰山之莲",
+          "vod_year": "2026",
+          "type_name": "短剧",
+          "lines": 1,
+          "has_m3u8": true
+        }
+      ],
+      "final_score": 0.8577
     },
     {
       "domain": "api.douapi.cc",
@@ -7428,224 +7428,6 @@
       "final_score": 0.8538
     },
     {
-      "domain": "iqiyizyapi.com",
-      "name": "爱奇艺资源站",
-      "url": "https://iqiyizyapi.com",
-      "api_guess": "https://iqiyizyapi.com/api.php/provide/vod",
-      "api_from_source": true,
-      "v0_scores": {
-        "reachable": 1.0,
-        "awesome_rating": 0.0,
-        "speed_rank": 9999,
-        "zy_rating": 4.4,
-        "zy_resource_count": 66369,
-        "zy_today_updates": 15
-      },
-      "tags": [
-        "ziyuanzhan"
-      ],
-      "source_meta": {
-        "ziyuanzhan": {
-          "status": "ok",
-          "health": {
-            "url": "https://iqiyizyapi.com",
-            "status_code": 200,
-            "response_time_ms": 1907.92,
-            "is_alive": true,
-            "error": null
-          },
-          "source_url": "https://www.ziyuanzu.com/source/aiqiyiziyuanzhan",
-          "description": "爱奇艺资源采集站，资源丰富"
-        }
-      },
-      "last_checked": null,
-      "rank": 35,
-      "probe": {
-        "type": "maccms",
-        "api": "https://iqiyizyapi.com/api.php/provide/vod",
-        "final_api_host": "iqiyizyapi.com",
-        "detail_status": 200,
-        "fresh_status": 200,
-        "total": 71891,
-        "fresh_24h": 20,
-        "fresh_mode": "vod_time",
-        "type_count": 3,
-        "sample_size": 20,
-        "recent_ratio": 0.95,
-        "has_play_url": true
-      },
-      "scores": {
-        "freshness": 1.0,
-        "coverage": 0.8197,
-        "quality": 0.6,
-        "reachability": 1.0,
-        "usability": 0.45
-      },
-      "_detail_rows": [
-        {
-          "vod_id": 89327,
-          "vod_name": "百川归海",
-          "vod_year": "2026",
-          "type_name": "短剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89326,
-          "vod_name": "变假为真，从两千块开始逆袭",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89325,
-          "vod_name": "没福硬享，全家都怕我没了",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89324,
-          "vod_name": "听导师的话，不要在考研时渡劫！",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89323,
-          "vod_name": "东北小福星，骑猪回霍家成团宠",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89322,
-          "vod_name": "穿成七零弃妇，我靠神医带俩崽逆袭",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89321,
-          "vod_name": "来到末世偏偏遇上命定搭档",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89320,
-          "vod_name": "要离婚了，老黄的股票涨翻了",
-          "vod_year": "2026",
-          "type_name": "短剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89319,
-          "vod_name": "全家穿：发家致富养崽崽第一季",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89318,
-          "vod_name": "我的学区房",
-          "vod_year": "2026",
-          "type_name": "短剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89317,
-          "vod_name": "绑定购物系统后我的人生开挂了",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89316,
-          "vod_name": "小兕子：我在东北玩泥巴第二季",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89315,
-          "vod_name": "不忠的秘密",
-          "vod_year": "2026",
-          "type_name": "短剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89314,
-          "vod_name": "别躲！祁先生对你蓄谋已久",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89313,
-          "vod_name": "大乾风云：从病秧子开始蜕变走上朝堂",
-          "vod_year": "2026",
-          "type_name": "短剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89312,
-          "vod_name": "让你送快递，你摘下冰山之莲",
-          "vod_year": "2026",
-          "type_name": "短剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89311,
-          "vod_name": "野蔷薇：绽放",
-          "vod_year": "2026",
-          "type_name": "短剧",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 88458,
-          "vod_name": "声生不息·天涯共此时",
-          "vod_year": "2026",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 9229,
-          "vod_name": "你好星期六",
-          "vod_year": "2022",
-          "type_name": "大陆综艺",
-          "lines": 1,
-          "has_m3u8": true
-        },
-        {
-          "vod_id": 89310,
-          "vod_name": "什么我夫君是外来的！",
-          "vod_year": "2026",
-          "type_name": "AI漫剧",
-          "lines": 1,
-          "has_m3u8": true
-        }
-      ],
-      "final_score": 0.8532
-    },
-    {
       "domain": "suonizy.net",
       "name": "索尼采集站",
       "url": "https://suonizy.net",
@@ -7677,7 +7459,7 @@
         }
       },
       "last_checked": null,
-      "rank": 36,
+      "rank": 35,
       "probe": {
         "type": "maccms",
         "api": "https://suonizy.net/api.php/provide/vod/",
@@ -7862,6 +7644,224 @@
         }
       ],
       "final_score": 0.8282
+    },
+    {
+      "domain": "api.wujinapi.me",
+      "name": "无尽资源站",
+      "url": "https://api.wujinapi.me",
+      "api_guess": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api_from_source": true,
+      "v0_scores": {
+        "reachable": 1.0,
+        "awesome_rating": 0.0,
+        "speed_rank": 5,
+        "zy_rating": 4.5,
+        "zy_resource_count": 118487,
+        "zy_today_updates": 20
+      },
+      "tags": [
+        "ziyuanzhan"
+      ],
+      "source_meta": {
+        "ziyuanzhan": {
+          "status": "ok",
+          "health": {
+            "url": "https://api.wujinapi.me",
+            "status_code": 403,
+            "response_time_ms": 125.77,
+            "is_alive": true,
+            "error": "HTTP 403 (在线但受限)"
+          },
+          "source_url": "https://www.ziyuanzu.com/source/wujinziyuanzhan",
+          "description": "无尽资源采集站，资源丰富稳定"
+        }
+      },
+      "last_checked": null,
+      "rank": 36,
+      "probe": {
+        "type": "maccms",
+        "api": "https://api.wujinapi.me/api.php/provide/vod/",
+        "final_api_host": "api.wujinapi.me",
+        "detail_status": 200,
+        "fresh_status": 200,
+        "total": 126592,
+        "fresh_24h": 20,
+        "fresh_mode": "vod_time",
+        "type_count": 1,
+        "sample_size": 20,
+        "recent_ratio": 1.0,
+        "has_play_url": true
+      },
+      "scores": {
+        "freshness": 1.0,
+        "coverage": 0.7326,
+        "quality": 0.6,
+        "reachability": 1.0,
+        "usability": 0.45
+      },
+      "_detail_rows": [
+        {
+          "vod_id": 177178,
+          "vod_name": "敌众我寡，废柴军师反手定乾坤",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177177,
+          "vod_name": "放弃一个亿，我选了每秒增加一毛",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177176,
+          "vod_name": "捡到十亿黄金，我扮乞丐回家",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177175,
+          "vod_name": "房东大爷逆袭记",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177174,
+          "vod_name": "悍妻有神力，携夫筑良田",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177173,
+          "vod_name": "恐怖副本：我的发财副本第二季",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177172,
+          "vod_name": "急诊摸鱼王",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177171,
+          "vod_name": "彩运照人心",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177170,
+          "vod_name": "当护工第一天，老人给我转了100万",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177169,
+          "vod_name": "当家主母的自我修养",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177168,
+          "vod_name": "当她假男友后全家求我别走",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177167,
+          "vod_name": "废太子躺赢：太子妃超凶猛第二季",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177166,
+          "vod_name": "幕后歌神",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177165,
+          "vod_name": "帮室友化妆一年，她们让我赔钱",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177164,
+          "vod_name": "带娃摆摊，前夫找上门第一季",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177163,
+          "vod_name": "巨婴觉醒",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177162,
+          "vod_name": "寒门父子，携手踏锦绣仕途第7季",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177161,
+          "vod_name": "家妻非人，但实在貌美",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177160,
+          "vod_name": "婚途折返时，我另赴良缘",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        },
+        {
+          "vod_id": 177159,
+          "vod_name": "婚礼被弃，我当场嫁给了千亿大佬",
+          "vod_year": "2026",
+          "type_name": "漫剧",
+          "lines": 1,
+          "has_m3u8": true
+        }
+      ],
+      "final_score": 0.8265
     },
     {
       "domain": "jipinvip1.com",

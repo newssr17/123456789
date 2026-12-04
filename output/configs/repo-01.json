@@ -1,15 +1,6 @@
 {
   "sites": [
     {
-      "key": "ddmf_net",
-      "name": "蛋蛋魔法",
-      "type": 1,
-      "api": "https://ddmf.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "lovedan_net",
       "name": "艾旦资源站",
       "type": 1,
@@ -19,10 +10,10 @@
       "filterable": 1
     },
     {
-      "key": "mtzy5_com",
-      "name": "茅台资源站",
+      "key": "ddmf_net",
+      "name": "蛋蛋魔法",
       "type": 1,
-      "api": "https://mtzy5.com/api.php/provide/vod/",
+      "api": "https://ddmf.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -86,6 +77,15 @@
       "name": "金鹰资源站",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hongniuzy2_com",
+      "name": "红牛资源站",
+      "type": 1,
+      "api": "http://hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

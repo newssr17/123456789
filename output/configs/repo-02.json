@@ -1,15 +1,6 @@
 {
   "sites": [
     {
-      "key": "hongniuzy2_com",
-      "name": "红牛资源站",
-      "type": 1,
-      "api": "http://hongniuzy2.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "apiyutu_com",
       "name": "玉兔资源站",
       "type": 1,
@@ -50,6 +41,15 @@
       "name": "奶香香资源站",
       "type": 1,
       "api": "https://naixxzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mtzy5_com",
+      "name": "茅台资源站",
+      "type": 1,
+      "api": "https://mtzy5.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

@@ -1,10 +1,10 @@
 {
   "sites": [
     {
-      "key": "api_wujinapi_me",
-      "name": "无尽资源站",
+      "key": "api_apibdzy_com",
+      "name": "百度云资源站",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -19,19 +19,19 @@
       "filterable": 1
     },
     {
-      "key": "api_apibdzy_com",
-      "name": "百度云资源站",
+      "key": "tyyszyapi_com",
+      "name": "天涯影视资源站",
       "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "api": "https://tyyszyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "tyyszyapi_com",
-      "name": "天涯影视资源站",
+      "key": "iqiyizyapi_com",
+      "name": "爱奇艺资源站",
       "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -55,19 +55,19 @@
       "filterable": 1
     },
     {
-      "key": "iqiyizyapi_com",
-      "name": "爱奇艺资源站",
+      "key": "suonizy_net",
+      "name": "索尼采集站",
       "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "api": "https://suonizy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "suonizy_net",
-      "name": "索尼采集站",
+      "key": "api_wujinapi_me",
+      "name": "无尽资源站",
       "type": 1,
-      "api": "https://suonizy.net/api.php/provide/vod/",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
