@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:16:31Z",
+  "generated_at": "2026-12-05T08:47:52Z",
   "total": 55,
   "top20": [
     {
@@ -7,49 +7,49 @@
       "name": "艾旦资源站",
       "domain": "lovedan.net",
       "api": "https://lovedan.net/api.php/provide/vod",
-      "final_score": 0.972,
+      "final_score": 0.9745,
       "fresh_24h": 20,
-      "total_titles": 191740,
-      "stability_30d": 0.0
+      "total_titles": 191937,
+      "stability_30d": 0.3333
     },
     {
       "rank": 2,
       "name": "蛋蛋魔法",
       "domain": "ddmf.net",
       "api": "https://ddmf.net/api.php/provide/vod/",
-      "final_score": 0.962,
+      "final_score": 0.9645,
       "fresh_24h": 20,
-      "total_titles": 191740,
-      "stability_30d": 0.0
+      "total_titles": 191937,
+      "stability_30d": 0.3333
     },
     {
       "rank": 3,
-      "name": "速播资源站",
-      "domain": "subocj.com",
-      "api": "https://subocj.com/api.php/provide/vod/",
-      "final_score": 0.9356,
+      "name": "茅台资源站",
+      "domain": "mtzy5.com",
+      "api": "https://mtzy5.com/api.php/provide/vod/",
+      "final_score": 0.9378,
       "fresh_24h": 20,
-      "total_titles": 119912,
-      "stability_30d": 0.5
+      "total_titles": 154198,
+      "stability_30d": 1.0
     },
     {
       "rank": 4,
+      "name": "金鹰资源站",
+      "domain": "jyzyapi.com",
+      "api": "https://jyzyapi.com/provide/vod/",
+      "final_score": 0.9356,
+      "fresh_24h": 20,
+      "total_titles": 120066,
+      "stability_30d": 1.0
+    },
+    {
+      "rank": 5,
       "name": "虎牙资源站",
       "domain": "huyazy.net",
       "api": "https://huyazy.net/api.php/provide/vod/",
       "final_score": 0.9355,
       "fresh_24h": 20,
-      "total_titles": 118890,
-      "stability_30d": 1.0
-    },
-    {
-      "rank": 5,
-      "name": "豪华资源站",
-      "domain": "haohuazy.com",
-      "api": "https://haohuazy.com/api.php/provide/vod/",
-      "final_score": 0.9314,
-      "fresh_24h": 20,
-      "total_titles": 119079,
+      "total_titles": 119000,
       "stability_30d": 1.0
     },
     {
@@ -57,109 +57,109 @@
       "name": "光速资源站",
       "domain": "api.guangsuapi.com",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-      "final_score": 0.9273,
+      "final_score": 0.9315,
       "fresh_24h": 20,
-      "total_titles": 119989,
+      "total_titles": 120081,
       "stability_30d": 1.0
     },
     {
       "rank": 7,
-      "name": "极速资源站",
-      "domain": "jszyapi.com",
-      "api": "https://jszyapi.com/api.php/provide/vod/",
-      "final_score": 0.9271,
+      "name": "非凡资源站",
+      "domain": "ffzy5.tv",
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "final_score": 0.9298,
       "fresh_24h": 20,
-      "total_titles": 118320,
+      "total_titles": 99444,
       "stability_30d": 1.0
     },
     {
       "rank": 8,
-      "name": "非凡资源站",
-      "domain": "ffzy5.tv",
-      "api": "https://ffzy5.tv/api.php/provide/vod/",
-      "final_score": 0.9256,
+      "name": "红牛资源站",
+      "domain": "hongniuzy2.com",
+      "api": "http://hongniuzy2.com/api.php/provide/vod/",
+      "final_score": 0.9272,
       "fresh_24h": 20,
-      "total_titles": 99427,
+      "total_titles": 119487,
       "stability_30d": 1.0
     },
     {
       "rank": 9,
-      "name": "金鹰资源站",
-      "domain": "jyzyapi.com",
-      "api": "https://jyzyapi.com/provide/vod/",
-      "final_score": 0.9187,
+      "name": "豪华资源站",
+      "domain": "haohuazy.com",
+      "api": "https://haohuazy.com/api.php/provide/vod/",
+      "final_score": 0.9272,
       "fresh_24h": 20,
-      "total_titles": 119974,
+      "total_titles": 119169,
       "stability_30d": 1.0
     },
     {
       "rank": 10,
-      "name": "红牛资源站",
-      "domain": "hongniuzy2.com",
-      "api": "http://hongniuzy2.com/api.php/provide/vod/",
-      "final_score": 0.9187,
+      "name": "速播资源站",
+      "domain": "subocj.com",
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "final_score": 0.923,
       "fresh_24h": 20,
-      "total_titles": 119396,
-      "stability_30d": 1.0
+      "total_titles": 120004,
+      "stability_30d": 0.6667
     },
     {
       "rank": 11,
+      "name": "极速资源站",
+      "domain": "jszyapi.com",
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "final_score": 0.9143,
+      "fresh_24h": 20,
+      "total_titles": 118411,
+      "stability_30d": 1.0
+    },
+    {
+      "rank": 12,
       "name": "老色X资源站",
       "domain": "apilsbzy1.com",
       "api": "https://apilsbzy1.com/api.php/provide/vod/",
       "final_score": 0.9007,
       "fresh_24h": 20,
-      "total_titles": 229720,
+      "total_titles": 230095,
       "stability_30d": 1.0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "玉兔资源站",
       "domain": "apiyutu.com",
       "api": "https://apiyutu.com/api.php/provide/vod/",
       "final_score": 0.9007,
       "fresh_24h": 20,
-      "total_titles": 229720,
-      "stability_30d": 0.5
+      "total_titles": 230095,
+      "stability_30d": 0.6667
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "奥斯卡资源站",
       "domain": "aosikazy.com",
       "api": "https://aosikazy.com/api.php/provide/vod/",
       "final_score": 0.9004,
       "fresh_24h": 20,
-      "total_titles": 221815,
+      "total_titles": 221904,
       "stability_30d": 1.0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "155资源站",
       "domain": "155api.com",
       "api": "https://155api.com/api.php/provide/vod",
       "final_score": 0.8994,
       "fresh_24h": 20,
-      "total_titles": 195019,
+      "total_titles": 195169,
       "stability_30d": 1.0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "奶香香资源站",
       "domain": "naixxzy.com",
       "api": "https://naixxzy.com/api.php/provide/vod/",
       "final_score": 0.899,
       "fresh_24h": 20,
-      "total_titles": 185428,
-      "stability_30d": 1.0
-    },
-    {
-      "rank": 16,
-      "name": "茅台资源站",
-      "domain": "mtzy5.com",
-      "api": "https://mtzy5.com/api.php/provide/vod/",
-      "final_score": 0.8989,
-      "fresh_24h": 20,
-      "total_titles": 154078,
+      "total_titles": 185524,
       "stability_30d": 1.0
     },
     {
@@ -169,7 +169,7 @@
       "api": "https://jkunzyapi.com/api.php/provide/vod",
       "final_score": 0.8964,
       "fresh_24h": 20,
-      "total_titles": 136263,
+      "total_titles": 136386,
       "stability_30d": 1.0
     },
     {
@@ -179,28 +179,28 @@
       "api": "https://json.xingba222.com/api.php/provide/vod",
       "final_score": 0.896,
       "fresh_24h": 20,
-      "total_titles": 129892,
+      "total_titles": 130089,
       "stability_30d": 1.0
     },
     {
       "rank": 19,
-      "name": "樱花资源站",
-      "domain": "m3u8.apiyhzy.com",
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "final_score": 0.8944,
-      "fresh_24h": 20,
-      "total_titles": 106227,
-      "stability_30d": 1.0
-    },
-    {
-      "rank": 20,
       "name": "黑料资源站",
       "domain": "heiliaozyapi.com",
       "api": "https://heiliaozyapi.com/api.php/provide/vod",
       "final_score": 0.8943,
       "fresh_24h": 20,
-      "total_titles": 105478,
-      "stability_30d": 0.5
+      "total_titles": 105541,
+      "stability_30d": 0.6667
+    },
+    {
+      "rank": 20,
+      "name": "魔都资源站",
+      "domain": "www.mdzyapi.com",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "final_score": 0.8932,
+      "fresh_24h": 20,
+      "total_titles": 92938,
+      "stability_30d": 1.0
     }
   ]
 }

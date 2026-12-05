@@ -1,6 +1,15 @@
 {
   "sites": [
     {
+      "key": "jszyapi_com",
+      "name": "极速资源站",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "apiyutu_com",
       "name": "玉兔资源站",
       "type": 1,
@@ -46,15 +55,6 @@
       "filterable": 1
     },
     {
-      "key": "mtzy5_com",
-      "name": "茅台资源站",
-      "type": 1,
-      "api": "https://mtzy5.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "jkunzyapi_com",
       "name": "JKUN资源站",
       "type": 1,
@@ -73,10 +73,10 @@
       "filterable": 1
     },
     {
-      "key": "m3u8_apiyhzy_com",
-      "name": "樱花资源站",
+      "key": "heiliaozyapi_com",
+      "name": "黑料资源站",
       "type": 1,
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "api": "https://heiliaozyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

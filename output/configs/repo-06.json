@@ -1,10 +1,19 @@
 {
   "sites": [
     {
-      "key": "fqzy_me",
-      "name": "番茄资源站",
+      "key": "www_jingpinx_com",
+      "name": "精品X资源站",
       "type": 1,
-      "api": "https://fqzy.me/api.php/provide/vod/",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "shayuapi_com",
+      "name": "鲨鱼资源站",
+      "type": 1,
+      "api": "https://shayuapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -14,15 +23,6 @@
       "name": "麻豆资源站",
       "type": 1,
       "api": "https://91md.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "hsckzy888_com",
-      "name": "黄色仓库资源",
-      "type": 1,
-      "api": "https://hsckzy888.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
